@@ -5,11 +5,7 @@
     "description": "通过数学不懂掌握学习方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "lm-q-000395",
-      "lm-q-002909",
-      "lm-q-001283"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数学不懂"
     ],
@@ -29,11 +25,7 @@
     "description": "通过英语单词掌握学习方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "lm-q-000014",
-      "lm-q-002069",
-      "lm-q-000229"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "英语单词"
     ],
@@ -53,11 +45,7 @@
     "description": "通过编程入门掌握学习方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "lm-q-002847",
-      "lm-q-002985",
-      "lm-q-003066"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "编程入门"
     ],
@@ -77,11 +65,7 @@
     "description": "通过算法刷题掌握学习方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "lm-q-001574",
-      "lm-q-000027",
-      "lm-q-003365"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "算法刷题"
     ],
@@ -101,11 +85,7 @@
     "description": "通过数字逻辑掌握学习方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "lm-q-001750",
-      "lm-q-002880",
-      "lm-q-000652"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数字逻辑"
     ],
@@ -125,11 +105,7 @@
     "description": "通过操作系统掌握学习方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "lm-q-001181",
-      "lm-q-002025",
-      "lm-q-002737"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "操作系统"
     ],
@@ -149,11 +125,7 @@
     "description": "通过考研复习掌握学习方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "lm-q-002827",
-      "lm-q-002133",
-      "lm-q-003383"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "考研复习"
     ],
@@ -173,11 +145,7 @@
     "description": "通过四六级掌握学习方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "lm-q-001549",
-      "lm-q-002178",
-      "lm-q-001831"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "四六级"
     ],
@@ -197,11 +165,7 @@
     "description": "通过项目学习掌握学习方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "lm-q-000979",
-      "lm-q-002055",
-      "lm-q-003460"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "项目学习"
     ],
@@ -221,11 +185,7 @@
     "description": "通过技术面试掌握学习方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "lm-q-000507",
-      "lm-q-001763",
-      "lm-q-002641"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "技术面试"
     ],
@@ -245,11 +205,7 @@
     "description": "通过错题本设计掌握学习方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "lm-q-003063",
-      "lm-q-001519",
-      "lm-q-000319"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "错题本设计"
     ],
@@ -269,11 +225,7 @@
     "description": "通过Obsidian知识库掌握学习方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "lm-q-002424",
-      "lm-q-002242",
-      "lm-q-001083"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Obsidian知识库"
     ],
@@ -293,11 +245,7 @@
     "description": "通过Notion看板掌握学习方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "lm-q-003228",
-      "lm-q-002537",
-      "lm-q-001314"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Notion看板"
     ],
@@ -317,11 +265,7 @@
     "description": "通过GitHub日志掌握学习方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "lm-q-002576",
-      "lm-q-001176",
-      "lm-q-001382"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "GitHub日志"
     ],
@@ -341,11 +285,7 @@
     "description": "通过拖延修复掌握学习方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "lm-q-002932",
-      "lm-q-001638",
-      "lm-q-001082"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "拖延修复"
     ],
@@ -365,11 +305,7 @@
     "description": "通过计划复盘掌握学习方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "lm-q-002899",
-      "lm-q-002843",
-      "lm-q-001362"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "计划复盘"
     ],
@@ -389,11 +325,7 @@
     "description": "通过长期系统掌握学习方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "lm-q-003429",
-      "lm-q-000796",
-      "lm-q-002298"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "长期系统"
     ],
@@ -413,11 +345,7 @@
     "description": "通过数学不懂掌握学习方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "lm-q-000216",
-      "lm-q-000132",
-      "lm-q-002115"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数学不懂"
     ],
@@ -437,11 +365,7 @@
     "description": "通过英语单词掌握学习方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "lm-q-001939",
-      "lm-q-001073",
-      "lm-q-002292"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "英语单词"
     ],
@@ -461,11 +385,7 @@
     "description": "通过编程入门掌握学习方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "lm-q-000696",
-      "lm-q-002369",
-      "lm-q-000485"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "编程入门"
     ],
@@ -485,11 +405,7 @@
     "description": "通过算法刷题掌握学习方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "lm-q-000103",
-      "lm-q-000408",
-      "lm-q-001617"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "算法刷题"
     ],
@@ -509,11 +425,7 @@
     "description": "通过数字逻辑掌握学习方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "lm-q-001319",
-      "lm-q-003087",
-      "lm-q-003075"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数字逻辑"
     ],
@@ -533,11 +445,7 @@
     "description": "通过操作系统掌握学习方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "lm-q-001694",
-      "lm-q-001000",
-      "lm-q-003028"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "操作系统"
     ],
@@ -557,11 +465,7 @@
     "description": "通过考研复习掌握学习方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "lm-q-002448",
-      "lm-q-003274",
-      "lm-q-001283"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "考研复习"
     ],
@@ -581,11 +485,7 @@
     "description": "通过四六级掌握学习方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "lm-q-002654",
-      "lm-q-000935",
-      "lm-q-002378"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "四六级"
     ],
@@ -605,11 +505,7 @@
     "description": "通过项目学习掌握学习方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "lm-q-000707",
-      "lm-q-000686",
-      "lm-q-001949"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "项目学习"
     ],
@@ -629,11 +525,7 @@
     "description": "通过技术面试掌握学习方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "lm-q-000629",
-      "lm-q-001219",
-      "lm-q-000026"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "技术面试"
     ],
@@ -653,11 +545,7 @@
     "description": "通过错题本设计掌握学习方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "lm-q-002963",
-      "lm-q-001861",
-      "lm-q-001602"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "错题本设计"
     ],
@@ -677,11 +565,7 @@
     "description": "通过Obsidian知识库掌握学习方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "lm-q-000253",
-      "lm-q-002922",
-      "lm-q-001047"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Obsidian知识库"
     ],
@@ -701,11 +585,7 @@
     "description": "通过Notion看板掌握学习方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "lm-q-002665",
-      "lm-q-000698",
-      "lm-q-001966"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Notion看板"
     ],
@@ -725,11 +605,7 @@
     "description": "通过GitHub日志掌握学习方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "lm-q-003435",
-      "lm-q-000554",
-      "lm-q-002679"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "GitHub日志"
     ],
@@ -749,11 +625,7 @@
     "description": "通过拖延修复掌握学习方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "lm-q-000627",
-      "lm-q-000603",
-      "lm-q-002370"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "拖延修复"
     ],
@@ -773,11 +645,7 @@
     "description": "通过计划复盘掌握学习方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "lm-q-000882",
-      "lm-q-003491",
-      "lm-q-000511"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "计划复盘"
     ],
@@ -797,11 +665,7 @@
     "description": "通过长期系统掌握学习方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "lm-q-001669",
-      "lm-q-002148",
-      "lm-q-003487"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "长期系统"
     ],
@@ -821,11 +685,7 @@
     "description": "通过数学不懂掌握学习方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "lm-q-000451",
-      "lm-q-001685",
-      "lm-q-000313"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数学不懂"
     ],
@@ -845,11 +705,7 @@
     "description": "通过英语单词掌握学习方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "lm-q-000915",
-      "lm-q-003393",
-      "lm-q-001072"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "英语单词"
     ],
@@ -869,11 +725,7 @@
     "description": "通过编程入门掌握学习方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "lm-q-001789",
-      "lm-q-000857",
-      "lm-q-001132"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "编程入门"
     ],
@@ -893,11 +745,7 @@
     "description": "通过算法刷题掌握学习方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "lm-q-002089",
-      "lm-q-002586",
-      "lm-q-002663"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "算法刷题"
     ],
@@ -917,11 +765,7 @@
     "description": "通过数字逻辑掌握学习方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "lm-q-001196",
-      "lm-q-002810",
-      "lm-q-000209"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数字逻辑"
     ],
@@ -941,11 +785,7 @@
     "description": "通过操作系统掌握学习方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "lm-q-001537",
-      "lm-q-001957",
-      "lm-q-002628"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "操作系统"
     ],
@@ -965,11 +805,7 @@
     "description": "通过考研复习掌握学习方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "lm-q-000173",
-      "lm-q-001105",
-      "lm-q-002730"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "考研复习"
     ],
@@ -989,11 +825,7 @@
     "description": "通过四六级掌握学习方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "lm-q-001641",
-      "lm-q-000706",
-      "lm-q-003113"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "四六级"
     ],
@@ -1013,11 +845,7 @@
     "description": "通过项目学习掌握学习方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "lm-q-000407",
-      "lm-q-003274",
-      "lm-q-000824"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "项目学习"
     ],
@@ -1037,11 +865,7 @@
     "description": "通过技术面试掌握学习方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "lm-q-000225",
-      "lm-q-003497",
-      "lm-q-001828"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "技术面试"
     ],
@@ -1061,11 +885,7 @@
     "description": "通过错题本设计掌握学习方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "lm-q-003000",
-      "lm-q-002431",
-      "lm-q-001249"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "错题本设计"
     ],
@@ -1085,11 +905,7 @@
     "description": "通过Obsidian知识库掌握学习方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "lm-q-002997",
-      "lm-q-001599",
-      "lm-q-001402"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Obsidian知识库"
     ],
@@ -1109,11 +925,7 @@
     "description": "通过Notion看板掌握学习方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "lm-q-002607",
-      "lm-q-001625",
-      "lm-q-000481"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Notion看板"
     ],
@@ -1133,11 +945,7 @@
     "description": "通过GitHub日志掌握学习方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "lm-q-001700",
-      "lm-q-001483",
-      "lm-q-000157"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "GitHub日志"
     ],
@@ -1157,11 +965,7 @@
     "description": "通过拖延修复掌握学习方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "lm-q-003190",
-      "lm-q-002468",
-      "lm-q-000769"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "拖延修复"
     ],
@@ -1181,11 +985,7 @@
     "description": "通过计划复盘掌握学习方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "lm-q-001082",
-      "lm-q-003332",
-      "lm-q-000870"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "计划复盘"
     ],
@@ -1205,11 +1005,7 @@
     "description": "通过长期系统掌握学习方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "lm-q-001275",
-      "lm-q-001602",
-      "lm-q-000822"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "长期系统"
     ],
@@ -1229,11 +1025,7 @@
     "description": "通过数学不懂掌握学习方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "lm-q-002529",
-      "lm-q-001134",
-      "lm-q-000820"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数学不懂"
     ],
@@ -1253,11 +1045,7 @@
     "description": "通过英语单词掌握学习方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "lm-q-003171",
-      "lm-q-002264",
-      "lm-q-003316"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "英语单词"
     ],
@@ -1277,11 +1065,7 @@
     "description": "通过编程入门掌握学习方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "lm-q-002864",
-      "lm-q-001886",
-      "lm-q-002947"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "编程入门"
     ],
@@ -1301,11 +1085,7 @@
     "description": "通过算法刷题掌握学习方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "lm-q-001678",
-      "lm-q-001307",
-      "lm-q-001687"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "算法刷题"
     ],
@@ -1325,11 +1105,7 @@
     "description": "通过数字逻辑掌握学习方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "lm-q-000458",
-      "lm-q-002948",
-      "lm-q-001707"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数字逻辑"
     ],
@@ -1349,11 +1125,7 @@
     "description": "通过操作系统掌握学习方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "lm-q-002259",
-      "lm-q-002526",
-      "lm-q-003479"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "操作系统"
     ],
@@ -1373,11 +1145,7 @@
     "description": "通过考研复习掌握学习方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "lm-q-002066",
-      "lm-q-002289",
-      "lm-q-001916"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "考研复习"
     ],
@@ -1397,11 +1165,7 @@
     "description": "通过四六级掌握学习方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "lm-q-000747",
-      "lm-q-003122",
-      "lm-q-001846"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "四六级"
     ],
@@ -1421,11 +1185,7 @@
     "description": "通过项目学习掌握学习方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "lm-q-003456",
-      "lm-q-000597",
-      "lm-q-002813"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "项目学习"
     ],
@@ -1445,11 +1205,7 @@
     "description": "通过技术面试掌握学习方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "lm-q-000556",
-      "lm-q-002391",
-      "lm-q-001783"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "技术面试"
     ],
@@ -1469,11 +1225,7 @@
     "description": "通过错题本设计掌握学习方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "lm-q-000252",
-      "lm-q-001563",
-      "lm-q-001356"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "错题本设计"
     ],
@@ -1493,11 +1245,7 @@
     "description": "通过Obsidian知识库掌握学习方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "lm-q-000885",
-      "lm-q-000970",
-      "lm-q-003412"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Obsidian知识库"
     ],
@@ -1517,11 +1265,7 @@
     "description": "通过Notion看板掌握学习方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "lm-q-002178",
-      "lm-q-003498",
-      "lm-q-000453"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Notion看板"
     ],
@@ -1541,11 +1285,7 @@
     "description": "通过GitHub日志掌握学习方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "lm-q-002360",
-      "lm-q-001879",
-      "lm-q-002441"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "GitHub日志"
     ],
@@ -1565,11 +1305,7 @@
     "description": "通过拖延修复掌握学习方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "lm-q-002543",
-      "lm-q-002241",
-      "lm-q-001492"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "拖延修复"
     ],
@@ -1589,11 +1325,7 @@
     "description": "通过计划复盘掌握学习方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "lm-q-000493",
-      "lm-q-002690",
-      "lm-q-003196"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "计划复盘"
     ],
@@ -1613,11 +1345,7 @@
     "description": "通过长期系统掌握学习方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "lm-q-002148",
-      "lm-q-000677",
-      "lm-q-000963"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "长期系统"
     ],
@@ -1637,11 +1365,7 @@
     "description": "通过数学不懂掌握学习方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "lm-q-000384",
-      "lm-q-000741",
-      "lm-q-000545"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数学不懂"
     ],
@@ -1661,11 +1385,7 @@
     "description": "通过英语单词掌握学习方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "lm-q-001279",
-      "lm-q-001569",
-      "lm-q-000716"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "英语单词"
     ],
@@ -1685,11 +1405,7 @@
     "description": "通过编程入门掌握学习方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "lm-q-002112",
-      "lm-q-002082",
-      "lm-q-002240"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "编程入门"
     ],
@@ -1709,11 +1425,7 @@
     "description": "通过算法刷题掌握学习方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "lm-q-001848",
-      "lm-q-001589",
-      "lm-q-002658"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "算法刷题"
     ],
@@ -1733,11 +1445,7 @@
     "description": "通过数字逻辑掌握学习方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "lm-q-000647",
-      "lm-q-002513",
-      "lm-q-002571"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数字逻辑"
     ],
@@ -1757,11 +1465,7 @@
     "description": "通过操作系统掌握学习方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "lm-q-001678",
-      "lm-q-000363",
-      "lm-q-003171"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "操作系统"
     ],
@@ -1781,11 +1485,7 @@
     "description": "通过考研复习掌握学习方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "lm-q-002675",
-      "lm-q-000308",
-      "lm-q-000633"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "考研复习"
     ],
@@ -1805,11 +1505,7 @@
     "description": "通过四六级掌握学习方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "lm-q-001950",
-      "lm-q-003431",
-      "lm-q-001510"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "四六级"
     ],
@@ -1829,11 +1525,7 @@
     "description": "通过项目学习掌握学习方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "lm-q-001926",
-      "lm-q-001438",
-      "lm-q-001375"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "项目学习"
     ],
@@ -1853,11 +1545,7 @@
     "description": "通过技术面试掌握学习方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "lm-q-003279",
-      "lm-q-001423",
-      "lm-q-000313"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "技术面试"
     ],
@@ -1877,11 +1565,7 @@
     "description": "通过错题本设计掌握学习方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "lm-q-002947",
-      "lm-q-000628",
-      "lm-q-003229"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "错题本设计"
     ],
@@ -1901,11 +1585,7 @@
     "description": "通过Obsidian知识库掌握学习方法",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "lm-q-002376",
-      "lm-q-001700",
-      "lm-q-002939"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Obsidian知识库"
     ],
@@ -1925,11 +1605,7 @@
     "description": "通过Notion看板掌握学习方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "lm-q-001605",
-      "lm-q-001994",
-      "lm-q-002679"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Notion看板"
     ],
@@ -1949,11 +1625,7 @@
     "description": "通过GitHub日志掌握学习方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "lm-q-001138",
-      "lm-q-003099",
-      "lm-q-002586"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "GitHub日志"
     ],
@@ -1973,11 +1645,7 @@
     "description": "通过拖延修复掌握学习方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "lm-q-003249",
-      "lm-q-002127",
-      "lm-q-002326"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "拖延修复"
     ],
@@ -1997,11 +1665,7 @@
     "description": "通过计划复盘掌握学习方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "lm-q-003288",
-      "lm-q-003421",
-      "lm-q-002793"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "计划复盘"
     ],
@@ -2021,11 +1685,7 @@
     "description": "通过长期系统掌握学习方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "lm-q-002830",
-      "lm-q-001488",
-      "lm-q-002787"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "长期系统"
     ],
@@ -2045,11 +1705,7 @@
     "description": "通过数学不懂掌握学习方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "lm-q-002464",
-      "lm-q-002180",
-      "lm-q-000899"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数学不懂"
     ],
@@ -2069,11 +1725,7 @@
     "description": "通过英语单词掌握学习方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "lm-q-003089",
-      "lm-q-001584",
-      "lm-q-002845"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "英语单词"
     ],
@@ -2093,11 +1745,7 @@
     "description": "通过编程入门掌握学习方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "lm-q-003117",
-      "lm-q-000029",
-      "lm-q-002657"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "编程入门"
     ],
@@ -2117,11 +1765,7 @@
     "description": "通过算法刷题掌握学习方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "lm-q-001890",
-      "lm-q-000516",
-      "lm-q-001207"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "算法刷题"
     ],
@@ -2141,11 +1785,7 @@
     "description": "通过数字逻辑掌握学习方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "lm-q-001982",
-      "lm-q-002051",
-      "lm-q-000285"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数字逻辑"
     ],
@@ -2165,11 +1805,7 @@
     "description": "通过操作系统掌握学习方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "lm-q-002139",
-      "lm-q-003427",
-      "lm-q-001130"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "操作系统"
     ],
@@ -2189,11 +1825,7 @@
     "description": "通过考研复习掌握学习方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "lm-q-003230",
-      "lm-q-002836",
-      "lm-q-002013"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "考研复习"
     ],
@@ -2213,11 +1845,7 @@
     "description": "通过四六级掌握学习方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "lm-q-000994",
-      "lm-q-003236",
-      "lm-q-003451"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "四六级"
     ],
@@ -2237,11 +1865,7 @@
     "description": "通过项目学习掌握学习方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "lm-q-003344",
-      "lm-q-000749",
-      "lm-q-001910"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "项目学习"
     ],
@@ -2261,11 +1885,7 @@
     "description": "通过技术面试掌握学习方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "lm-q-001426",
-      "lm-q-000533",
-      "lm-q-002044"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "技术面试"
     ],
@@ -2285,11 +1905,7 @@
     "description": "通过错题本设计掌握学习方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "lm-q-003447",
-      "lm-q-001335",
-      "lm-q-002447"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "错题本设计"
     ],
@@ -2309,11 +1925,7 @@
     "description": "通过Obsidian知识库掌握学习方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "lm-q-000518",
-      "lm-q-002180",
-      "lm-q-002340"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Obsidian知识库"
     ],
@@ -2333,11 +1945,7 @@
     "description": "通过Notion看板掌握学习方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "lm-q-002972",
-      "lm-q-000851",
-      "lm-q-000992"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Notion看板"
     ],
@@ -2357,11 +1965,7 @@
     "description": "通过GitHub日志掌握学习方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "lm-q-000587",
-      "lm-q-000886",
-      "lm-q-003233"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "GitHub日志"
     ],
@@ -2381,11 +1985,7 @@
     "description": "通过拖延修复掌握学习方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "lm-q-001009",
-      "lm-q-003466",
-      "lm-q-000098"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "拖延修复"
     ],
@@ -2405,11 +2005,7 @@
     "description": "通过计划复盘掌握学习方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "lm-q-000831",
-      "lm-q-001472",
-      "lm-q-002339"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "计划复盘"
     ],
@@ -2429,11 +2025,7 @@
     "description": "通过长期系统掌握学习方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "lm-q-001971",
-      "lm-q-003034",
-      "lm-q-002360"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "长期系统"
     ],
@@ -2453,11 +2045,7 @@
     "description": "通过数学不懂掌握学习方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "lm-q-001518",
-      "lm-q-003225",
-      "lm-q-000119"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数学不懂"
     ],
@@ -2477,11 +2065,7 @@
     "description": "通过英语单词掌握学习方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "lm-q-001236",
-      "lm-q-002520",
-      "lm-q-002825"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "英语单词"
     ],
@@ -2501,11 +2085,7 @@
     "description": "通过编程入门掌握学习方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "lm-q-000319",
-      "lm-q-002640",
-      "lm-q-002514"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "编程入门"
     ],
@@ -2525,11 +2105,7 @@
     "description": "通过算法刷题掌握学习方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "lm-q-002587",
-      "lm-q-000642",
-      "lm-q-003359"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "算法刷题"
     ],
@@ -2549,11 +2125,7 @@
     "description": "通过数字逻辑掌握学习方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "lm-q-002787",
-      "lm-q-002928",
-      "lm-q-002821"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数字逻辑"
     ],
@@ -2573,11 +2145,7 @@
     "description": "通过操作系统掌握学习方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "lm-q-002259",
-      "lm-q-000678",
-      "lm-q-003264"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "操作系统"
     ],
@@ -2597,11 +2165,7 @@
     "description": "通过考研复习掌握学习方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "lm-q-002599",
-      "lm-q-002618",
-      "lm-q-000080"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "考研复习"
     ],
@@ -2621,11 +2185,7 @@
     "description": "通过四六级掌握学习方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "lm-q-001896",
-      "lm-q-001615",
-      "lm-q-000743"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "四六级"
     ],
@@ -2645,11 +2205,7 @@
     "description": "通过项目学习掌握学习方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "lm-q-000707",
-      "lm-q-003284",
-      "lm-q-001431"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "项目学习"
     ],
@@ -2669,11 +2225,7 @@
     "description": "通过技术面试掌握学习方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "lm-q-001730",
-      "lm-q-002846",
-      "lm-q-000311"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "技术面试"
     ],
@@ -2693,11 +2245,7 @@
     "description": "通过错题本设计掌握学习方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "lm-q-002998",
-      "lm-q-001602",
-      "lm-q-000473"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "错题本设计"
     ],
@@ -2717,11 +2265,7 @@
     "description": "通过Obsidian知识库掌握学习方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "lm-q-001100",
-      "lm-q-003213",
-      "lm-q-000648"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Obsidian知识库"
     ],
@@ -2741,11 +2285,7 @@
     "description": "通过Notion看板掌握学习方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "lm-q-000390",
-      "lm-q-000460",
-      "lm-q-000301"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Notion看板"
     ],
@@ -2765,11 +2305,7 @@
     "description": "通过GitHub日志掌握学习方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "lm-q-000624",
-      "lm-q-001389",
-      "lm-q-001053"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "GitHub日志"
     ],
@@ -2789,11 +2325,7 @@
     "description": "通过拖延修复掌握学习方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "lm-q-003500",
-      "lm-q-003491",
-      "lm-q-002692"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "拖延修复"
     ],
@@ -2813,11 +2345,7 @@
     "description": "通过计划复盘掌握学习方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "lm-q-003366",
-      "lm-q-002544",
-      "lm-q-001975"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "计划复盘"
     ],
@@ -2837,11 +2365,7 @@
     "description": "通过长期系统掌握学习方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "lm-q-001685",
-      "lm-q-002506",
-      "lm-q-001529"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "长期系统"
     ],
@@ -2861,11 +2385,7 @@
     "description": "通过数学不懂掌握学习方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "lm-q-001844",
-      "lm-q-000948",
-      "lm-q-000528"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数学不懂"
     ],
@@ -2885,11 +2405,7 @@
     "description": "通过英语单词掌握学习方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "lm-q-001228",
-      "lm-q-003238",
-      "lm-q-000876"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "英语单词"
     ],
@@ -2909,11 +2425,7 @@
     "description": "通过编程入门掌握学习方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "lm-q-000186",
-      "lm-q-001531",
-      "lm-q-001386"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "编程入门"
     ],
@@ -2933,11 +2445,7 @@
     "description": "通过算法刷题掌握学习方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "lm-q-002063",
-      "lm-q-001183",
-      "lm-q-002872"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "算法刷题"
     ],
@@ -2957,11 +2465,7 @@
     "description": "通过数字逻辑掌握学习方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "lm-q-001171",
-      "lm-q-002082",
-      "lm-q-002161"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数字逻辑"
     ],
@@ -2981,11 +2485,7 @@
     "description": "通过操作系统掌握学习方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "lm-q-002541",
-      "lm-q-002616",
-      "lm-q-003035"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "操作系统"
     ],
@@ -3005,11 +2505,7 @@
     "description": "通过考研复习掌握学习方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "lm-q-001491",
-      "lm-q-003041",
-      "lm-q-003388"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "考研复习"
     ],
@@ -3029,11 +2525,7 @@
     "description": "通过四六级掌握学习方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "lm-q-002386",
-      "lm-q-002688",
-      "lm-q-002525"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "四六级"
     ],
@@ -3053,11 +2545,7 @@
     "description": "通过项目学习掌握学习方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "lm-q-000245",
-      "lm-q-002686",
-      "lm-q-002634"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "项目学习"
     ],
@@ -3077,11 +2565,7 @@
     "description": "通过技术面试掌握学习方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "lm-q-002468",
-      "lm-q-003278",
-      "lm-q-000940"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "技术面试"
     ],
@@ -3101,11 +2585,7 @@
     "description": "通过错题本设计掌握学习方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "lm-q-000439",
-      "lm-q-002180",
-      "lm-q-000840"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "错题本设计"
     ],
@@ -3125,11 +2605,7 @@
     "description": "通过Obsidian知识库掌握学习方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "lm-q-002909",
-      "lm-q-003262",
-      "lm-q-000042"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Obsidian知识库"
     ],
@@ -3149,11 +2625,7 @@
     "description": "通过Notion看板掌握学习方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "lm-q-001761",
-      "lm-q-002710",
-      "lm-q-000617"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Notion看板"
     ],
@@ -3173,11 +2645,7 @@
     "description": "通过GitHub日志掌握学习方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "lm-q-000191",
-      "lm-q-002858",
-      "lm-q-002054"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "GitHub日志"
     ],
@@ -3197,11 +2665,7 @@
     "description": "通过拖延修复掌握学习方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "lm-q-000145",
-      "lm-q-002062",
-      "lm-q-002743"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "拖延修复"
     ],
@@ -3221,11 +2685,7 @@
     "description": "通过计划复盘掌握学习方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "lm-q-002320",
-      "lm-q-002232",
-      "lm-q-001831"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "计划复盘"
     ],
@@ -3245,11 +2705,7 @@
     "description": "通过长期系统掌握学习方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "lm-q-001785",
-      "lm-q-001519",
-      "lm-q-003110"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "长期系统"
     ],
@@ -3269,11 +2725,7 @@
     "description": "通过数学不懂掌握学习方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "lm-q-001152",
-      "lm-q-003142",
-      "lm-q-001146"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数学不懂"
     ],
@@ -3293,11 +2745,7 @@
     "description": "通过英语单词掌握学习方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "lm-q-003292",
-      "lm-q-001106",
-      "lm-q-002371"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "英语单词"
     ],
@@ -3317,11 +2765,7 @@
     "description": "通过编程入门掌握学习方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "lm-q-002058",
-      "lm-q-002358",
-      "lm-q-000774"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "编程入门"
     ],
@@ -3341,11 +2785,7 @@
     "description": "通过算法刷题掌握学习方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "lm-q-000868",
-      "lm-q-002627",
-      "lm-q-000689"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "算法刷题"
     ],
@@ -3365,11 +2805,7 @@
     "description": "通过数字逻辑掌握学习方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "lm-q-001552",
-      "lm-q-000584",
-      "lm-q-002914"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数字逻辑"
     ],
@@ -3389,11 +2825,7 @@
     "description": "通过操作系统掌握学习方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "lm-q-002622",
-      "lm-q-002459",
-      "lm-q-003358"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "操作系统"
     ],
@@ -3413,11 +2845,7 @@
     "description": "通过考研复习掌握学习方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "lm-q-002907",
-      "lm-q-002155",
-      "lm-q-003272"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "考研复习"
     ],
@@ -3437,11 +2865,7 @@
     "description": "通过四六级掌握学习方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "lm-q-000280",
-      "lm-q-002735",
-      "lm-q-001530"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "四六级"
     ],
@@ -3461,11 +2885,7 @@
     "description": "通过项目学习掌握学习方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "lm-q-000710",
-      "lm-q-003219",
-      "lm-q-000765"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "项目学习"
     ],
@@ -3485,11 +2905,7 @@
     "description": "通过技术面试掌握学习方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "lm-q-000927",
-      "lm-q-002178",
-      "lm-q-002250"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "技术面试"
     ],
@@ -3509,11 +2925,7 @@
     "description": "通过错题本设计掌握学习方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "lm-q-003378",
-      "lm-q-000332",
-      "lm-q-001934"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "错题本设计"
     ],
@@ -3533,11 +2945,7 @@
     "description": "通过Obsidian知识库掌握学习方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "lm-q-002764",
-      "lm-q-000620",
-      "lm-q-000289"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Obsidian知识库"
     ],
@@ -3557,11 +2965,7 @@
     "description": "通过Notion看板掌握学习方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "lm-q-000186",
-      "lm-q-003084",
-      "lm-q-001655"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Notion看板"
     ],
@@ -3581,11 +2985,7 @@
     "description": "通过GitHub日志掌握学习方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "lm-q-001743",
-      "lm-q-002112",
-      "lm-q-002482"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "GitHub日志"
     ],
@@ -3605,11 +3005,7 @@
     "description": "通过拖延修复掌握学习方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "lm-q-000184",
-      "lm-q-001333",
-      "lm-q-000319"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "拖延修复"
     ],
@@ -3629,11 +3025,7 @@
     "description": "通过计划复盘掌握学习方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "lm-q-000454",
-      "lm-q-000908",
-      "lm-q-000765"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "计划复盘"
     ],
@@ -3653,11 +3045,7 @@
     "description": "通过长期系统掌握学习方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "lm-q-002248",
-      "lm-q-002441",
-      "lm-q-002142"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "长期系统"
     ],
@@ -3677,11 +3065,7 @@
     "description": "通过数学不懂掌握学习方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "lm-q-002320",
-      "lm-q-000988",
-      "lm-q-001884"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数学不懂"
     ],
@@ -3701,11 +3085,7 @@
     "description": "通过英语单词掌握学习方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "lm-q-001519",
-      "lm-q-001851",
-      "lm-q-000783"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "英语单词"
     ],
@@ -3725,11 +3105,7 @@
     "description": "通过编程入门掌握学习方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "lm-q-000112",
-      "lm-q-000416",
-      "lm-q-003128"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "编程入门"
     ],
@@ -3749,11 +3125,7 @@
     "description": "通过算法刷题掌握学习方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "lm-q-000140",
-      "lm-q-002806",
-      "lm-q-002442"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "算法刷题"
     ],
@@ -3773,11 +3145,7 @@
     "description": "通过数字逻辑掌握学习方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "lm-q-002806",
-      "lm-q-000015",
-      "lm-q-000505"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数字逻辑"
     ],
@@ -3797,11 +3165,7 @@
     "description": "通过操作系统掌握学习方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "lm-q-000565",
-      "lm-q-002432",
-      "lm-q-002430"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "操作系统"
     ],
@@ -3821,11 +3185,7 @@
     "description": "通过考研复习掌握学习方法",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "lm-q-001680",
-      "lm-q-000642",
-      "lm-q-001422"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "考研复习"
     ],
@@ -3845,11 +3205,7 @@
     "description": "通过四六级掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-000646",
-      "lm-q-002677",
-      "lm-q-001628"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "四六级"
     ],
@@ -3869,11 +3225,7 @@
     "description": "通过项目学习掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-000021",
-      "lm-q-000827",
-      "lm-q-003472"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "项目学习"
     ],
@@ -3893,11 +3245,7 @@
     "description": "通过技术面试掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-002955",
-      "lm-q-002720",
-      "lm-q-002331"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "技术面试"
     ],
@@ -3917,11 +3265,7 @@
     "description": "通过错题本设计掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-000702",
-      "lm-q-001341",
-      "lm-q-003478"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "错题本设计"
     ],
@@ -3941,11 +3285,7 @@
     "description": "通过Obsidian知识库掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-000237",
-      "lm-q-002505",
-      "lm-q-000905"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Obsidian知识库"
     ],
@@ -3965,11 +3305,7 @@
     "description": "通过Notion看板掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-001586",
-      "lm-q-000595",
-      "lm-q-001949"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Notion看板"
     ],
@@ -3989,11 +3325,7 @@
     "description": "通过GitHub日志掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-003308",
-      "lm-q-002764",
-      "lm-q-001726"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "GitHub日志"
     ],
@@ -4013,11 +3345,7 @@
     "description": "通过拖延修复掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-001159",
-      "lm-q-002566",
-      "lm-q-003211"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "拖延修复"
     ],
@@ -4037,11 +3365,7 @@
     "description": "通过计划复盘掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-002977",
-      "lm-q-001842",
-      "lm-q-001621"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "计划复盘"
     ],
@@ -4061,11 +3385,7 @@
     "description": "通过长期系统掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-003245",
-      "lm-q-001571",
-      "lm-q-001769"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "长期系统"
     ],
@@ -4085,11 +3405,7 @@
     "description": "通过数学不懂掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-003115",
-      "lm-q-003293",
-      "lm-q-000607"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数学不懂"
     ],
@@ -4109,11 +3425,7 @@
     "description": "通过英语单词掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-002340",
-      "lm-q-003028",
-      "lm-q-002558"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "英语单词"
     ],
@@ -4133,11 +3445,7 @@
     "description": "通过编程入门掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-002785",
-      "lm-q-001214",
-      "lm-q-001368"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "编程入门"
     ],
@@ -4157,11 +3465,7 @@
     "description": "通过算法刷题掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-002240",
-      "lm-q-003286",
-      "lm-q-001469"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "算法刷题"
     ],
@@ -4181,11 +3485,7 @@
     "description": "通过数字逻辑掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-002666",
-      "lm-q-003303",
-      "lm-q-002241"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数字逻辑"
     ],
@@ -4205,11 +3505,7 @@
     "description": "通过操作系统掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-003171",
-      "lm-q-002890",
-      "lm-q-003103"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "操作系统"
     ],
@@ -4229,11 +3525,7 @@
     "description": "通过考研复习掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-002688",
-      "lm-q-001524",
-      "lm-q-000872"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "考研复习"
     ],
@@ -4253,11 +3545,7 @@
     "description": "通过四六级掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-002434",
-      "lm-q-001571",
-      "lm-q-002070"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "四六级"
     ],
@@ -4277,11 +3565,7 @@
     "description": "通过项目学习掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-002933",
-      "lm-q-000261",
-      "lm-q-001247"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "项目学习"
     ],
@@ -4301,11 +3585,7 @@
     "description": "通过技术面试掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-000549",
-      "lm-q-000675",
-      "lm-q-002331"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "技术面试"
     ],
@@ -4325,11 +3605,7 @@
     "description": "通过错题本设计掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-001555",
-      "lm-q-000146",
-      "lm-q-000548"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "错题本设计"
     ],
@@ -4349,11 +3625,7 @@
     "description": "通过Obsidian知识库掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-003168",
-      "lm-q-002712",
-      "lm-q-001624"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Obsidian知识库"
     ],
@@ -4373,11 +3645,7 @@
     "description": "通过Notion看板掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-001496",
-      "lm-q-000081",
-      "lm-q-003066"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Notion看板"
     ],
@@ -4397,11 +3665,7 @@
     "description": "通过GitHub日志掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-000992",
-      "lm-q-000155",
-      "lm-q-001434"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "GitHub日志"
     ],
@@ -4421,11 +3685,7 @@
     "description": "通过拖延修复掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-001549",
-      "lm-q-001545",
-      "lm-q-001217"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "拖延修复"
     ],
@@ -4445,11 +3705,7 @@
     "description": "通过计划复盘掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-002578",
-      "lm-q-000857",
-      "lm-q-001986"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "计划复盘"
     ],
@@ -4469,11 +3725,7 @@
     "description": "通过长期系统掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-000635",
-      "lm-q-001584",
-      "lm-q-000370"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "长期系统"
     ],
@@ -4493,11 +3745,7 @@
     "description": "通过数学不懂掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-003019",
-      "lm-q-001838",
-      "lm-q-002298"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数学不懂"
     ],
@@ -4517,11 +3765,7 @@
     "description": "通过英语单词掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-002024",
-      "lm-q-001459",
-      "lm-q-001021"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "英语单词"
     ],
@@ -4541,11 +3785,7 @@
     "description": "通过编程入门掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-000915",
-      "lm-q-000344",
-      "lm-q-002441"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "编程入门"
     ],
@@ -4565,11 +3805,7 @@
     "description": "通过算法刷题掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-003362",
-      "lm-q-001063",
-      "lm-q-003271"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "算法刷题"
     ],
@@ -4589,11 +3825,7 @@
     "description": "通过数字逻辑掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-001115",
-      "lm-q-002617",
-      "lm-q-002055"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数字逻辑"
     ],
@@ -4613,11 +3845,7 @@
     "description": "通过操作系统掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-001892",
-      "lm-q-002187",
-      "lm-q-000687"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "操作系统"
     ],
@@ -4637,11 +3865,7 @@
     "description": "通过考研复习掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-002044",
-      "lm-q-001363",
-      "lm-q-001892"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "考研复习"
     ],
@@ -4661,11 +3885,7 @@
     "description": "通过四六级掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-000308",
-      "lm-q-003251",
-      "lm-q-001291"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "四六级"
     ],
@@ -4685,11 +3905,7 @@
     "description": "通过项目学习掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-000169",
-      "lm-q-000738",
-      "lm-q-002542"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "项目学习"
     ],
@@ -4709,11 +3925,7 @@
     "description": "通过技术面试掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-000540",
-      "lm-q-000935",
-      "lm-q-001958"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "技术面试"
     ],
@@ -4733,11 +3945,7 @@
     "description": "通过错题本设计掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-000702",
-      "lm-q-000668",
-      "lm-q-000774"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "错题本设计"
     ],
@@ -4757,11 +3965,7 @@
     "description": "通过Obsidian知识库掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-003139",
-      "lm-q-001860",
-      "lm-q-002394"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Obsidian知识库"
     ],
@@ -4781,11 +3985,7 @@
     "description": "通过Notion看板掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-003312",
-      "lm-q-000081",
-      "lm-q-000671"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Notion看板"
     ],
@@ -4805,11 +4005,7 @@
     "description": "通过GitHub日志掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-001421",
-      "lm-q-003371",
-      "lm-q-000872"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "GitHub日志"
     ],
@@ -4829,11 +4025,7 @@
     "description": "通过拖延修复掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-002388",
-      "lm-q-002656",
-      "lm-q-003030"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "拖延修复"
     ],
@@ -4853,11 +4045,7 @@
     "description": "通过计划复盘掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-000851",
-      "lm-q-000860",
-      "lm-q-002534"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "计划复盘"
     ],
@@ -4877,11 +4065,7 @@
     "description": "通过长期系统掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-002538",
-      "lm-q-002299",
-      "lm-q-000202"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "长期系统"
     ],
@@ -4901,11 +4085,7 @@
     "description": "通过数学不懂掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-000109",
-      "lm-q-002971",
-      "lm-q-001388"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数学不懂"
     ],
@@ -4925,11 +4105,7 @@
     "description": "通过英语单词掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-003270",
-      "lm-q-002577",
-      "lm-q-002074"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "英语单词"
     ],
@@ -4949,11 +4125,7 @@
     "description": "通过编程入门掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-000160",
-      "lm-q-001280",
-      "lm-q-002146"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "编程入门"
     ],
@@ -4973,11 +4145,7 @@
     "description": "通过算法刷题掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-003091",
-      "lm-q-003205",
-      "lm-q-000665"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "算法刷题"
     ],
@@ -4997,11 +4165,7 @@
     "description": "通过数字逻辑掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-000392",
-      "lm-q-003260",
-      "lm-q-003291"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数字逻辑"
     ],
@@ -5021,11 +4185,7 @@
     "description": "通过操作系统掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-002193",
-      "lm-q-003007",
-      "lm-q-001862"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "操作系统"
     ],
@@ -5045,11 +4205,7 @@
     "description": "通过考研复习掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-000956",
-      "lm-q-001156",
-      "lm-q-000092"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "考研复习"
     ],
@@ -5069,11 +4225,7 @@
     "description": "通过四六级掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-001614",
-      "lm-q-000405",
-      "lm-q-002519"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "四六级"
     ],
@@ -5093,11 +4245,7 @@
     "description": "通过项目学习掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-001907",
-      "lm-q-002525",
-      "lm-q-001396"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "项目学习"
     ],
@@ -5117,11 +4265,7 @@
     "description": "通过技术面试掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-002448",
-      "lm-q-001106",
-      "lm-q-000837"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "技术面试"
     ],
@@ -5141,11 +4285,7 @@
     "description": "通过错题本设计掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-002631",
-      "lm-q-001494",
-      "lm-q-002357"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "错题本设计"
     ],
@@ -5165,11 +4305,7 @@
     "description": "通过Obsidian知识库掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-001333",
-      "lm-q-002627",
-      "lm-q-000604"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Obsidian知识库"
     ],
@@ -5189,11 +4325,7 @@
     "description": "通过Notion看板掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-001892",
-      "lm-q-000657",
-      "lm-q-001974"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Notion看板"
     ],
@@ -5213,11 +4345,7 @@
     "description": "通过GitHub日志掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-003406",
-      "lm-q-002733",
-      "lm-q-003070"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "GitHub日志"
     ],
@@ -5237,11 +4365,7 @@
     "description": "通过拖延修复掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-002269",
-      "lm-q-002388",
-      "lm-q-001976"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "拖延修复"
     ],
@@ -5261,11 +4385,7 @@
     "description": "通过计划复盘掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-001143",
-      "lm-q-002539",
-      "lm-q-003077"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "计划复盘"
     ],
@@ -5285,11 +4405,7 @@
     "description": "通过长期系统掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-002483",
-      "lm-q-001799",
-      "lm-q-003053"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "长期系统"
     ],
@@ -5309,11 +4425,7 @@
     "description": "通过数学不懂掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-002789",
-      "lm-q-001803",
-      "lm-q-000833"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数学不懂"
     ],
@@ -5333,11 +4445,7 @@
     "description": "通过英语单词掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-003016",
-      "lm-q-002018",
-      "lm-q-002073"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "英语单词"
     ],
@@ -5357,11 +4465,7 @@
     "description": "通过编程入门掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-000571",
-      "lm-q-001159",
-      "lm-q-002792"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "编程入门"
     ],
@@ -5381,11 +4485,7 @@
     "description": "通过算法刷题掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-000437",
-      "lm-q-001028",
-      "lm-q-002164"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "算法刷题"
     ],
@@ -5405,11 +4505,7 @@
     "description": "通过数字逻辑掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-001938",
-      "lm-q-000056",
-      "lm-q-000070"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数字逻辑"
     ],
@@ -5429,11 +4525,7 @@
     "description": "通过操作系统掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-002223",
-      "lm-q-002180",
-      "lm-q-002409"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "操作系统"
     ],
@@ -5453,11 +4545,7 @@
     "description": "通过考研复习掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-002767",
-      "lm-q-002507",
-      "lm-q-002431"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "考研复习"
     ],
@@ -5477,11 +4565,7 @@
     "description": "通过四六级掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-000732",
-      "lm-q-001143",
-      "lm-q-001065"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "四六级"
     ],
@@ -5501,11 +4585,7 @@
     "description": "通过项目学习掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-000906",
-      "lm-q-002716",
-      "lm-q-003272"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "项目学习"
     ],
@@ -5525,11 +4605,7 @@
     "description": "通过技术面试掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-000812",
-      "lm-q-000672",
-      "lm-q-001385"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "技术面试"
     ],
@@ -5549,11 +4625,7 @@
     "description": "通过错题本设计掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-000682",
-      "lm-q-001001",
-      "lm-q-000726"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "错题本设计"
     ],
@@ -5573,11 +4645,7 @@
     "description": "通过Obsidian知识库掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-003084",
-      "lm-q-001435",
-      "lm-q-003069"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Obsidian知识库"
     ],
@@ -5597,11 +4665,7 @@
     "description": "通过Notion看板掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-003245",
-      "lm-q-001978",
-      "lm-q-003285"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Notion看板"
     ],
@@ -5621,11 +4685,7 @@
     "description": "通过GitHub日志掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-000595",
-      "lm-q-002273",
-      "lm-q-000568"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "GitHub日志"
     ],
@@ -5645,11 +4705,7 @@
     "description": "通过拖延修复掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-002863",
-      "lm-q-003370",
-      "lm-q-002024"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "拖延修复"
     ],
@@ -5669,11 +4725,7 @@
     "description": "通过计划复盘掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-002077",
-      "lm-q-003207",
-      "lm-q-002493"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "计划复盘"
     ],
@@ -5693,11 +4745,7 @@
     "description": "通过长期系统掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-000875",
-      "lm-q-000844",
-      "lm-q-003248"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "长期系统"
     ],
@@ -5717,11 +4765,7 @@
     "description": "通过数学不懂掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-003025",
-      "lm-q-000736",
-      "lm-q-002341"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数学不懂"
     ],
@@ -5741,11 +4785,7 @@
     "description": "通过英语单词掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-002914",
-      "lm-q-002831",
-      "lm-q-003484"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "英语单词"
     ],
@@ -5765,11 +4805,7 @@
     "description": "通过编程入门掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-000896",
-      "lm-q-001778",
-      "lm-q-003436"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "编程入门"
     ],
@@ -5789,11 +4825,7 @@
     "description": "通过算法刷题掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-000932",
-      "lm-q-002837",
-      "lm-q-000732"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "算法刷题"
     ],
@@ -5813,11 +4845,7 @@
     "description": "通过数字逻辑掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-003262",
-      "lm-q-003110",
-      "lm-q-002785"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数字逻辑"
     ],
@@ -5837,11 +4865,7 @@
     "description": "通过操作系统掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-001377",
-      "lm-q-002126",
-      "lm-q-000152"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "操作系统"
     ],
@@ -5861,11 +4885,7 @@
     "description": "通过考研复习掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-002179",
-      "lm-q-002886",
-      "lm-q-001570"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "考研复习"
     ],
@@ -5885,11 +4905,7 @@
     "description": "通过四六级掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-003386",
-      "lm-q-000476",
-      "lm-q-000318"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "四六级"
     ],
@@ -5909,11 +4925,7 @@
     "description": "通过项目学习掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-002462",
-      "lm-q-002388",
-      "lm-q-000683"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "项目学习"
     ],
@@ -5933,11 +4945,7 @@
     "description": "通过技术面试掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-002739",
-      "lm-q-000971",
-      "lm-q-002343"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "技术面试"
     ],
@@ -5957,11 +4965,7 @@
     "description": "通过错题本设计掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-000585",
-      "lm-q-003370",
-      "lm-q-002813"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "错题本设计"
     ],
@@ -5981,11 +4985,7 @@
     "description": "通过Obsidian知识库掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-001322",
-      "lm-q-000270",
-      "lm-q-001052"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Obsidian知识库"
     ],
@@ -6005,11 +5005,7 @@
     "description": "通过Notion看板掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-003454",
-      "lm-q-000156",
-      "lm-q-000409"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Notion看板"
     ],
@@ -6029,11 +5025,7 @@
     "description": "通过GitHub日志掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-000065",
-      "lm-q-001523",
-      "lm-q-001438"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "GitHub日志"
     ],
@@ -6053,11 +5045,7 @@
     "description": "通过拖延修复掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-002663",
-      "lm-q-002999",
-      "lm-q-000756"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "拖延修复"
     ],
@@ -6077,11 +5065,7 @@
     "description": "通过计划复盘掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-000624",
-      "lm-q-003472",
-      "lm-q-003270"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "计划复盘"
     ],
@@ -6101,11 +5085,7 @@
     "description": "通过长期系统掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-000245",
-      "lm-q-002662",
-      "lm-q-002610"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "长期系统"
     ],
@@ -6125,11 +5105,7 @@
     "description": "通过数学不懂掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-000593",
-      "lm-q-002240",
-      "lm-q-003028"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数学不懂"
     ],
@@ -6149,11 +5125,7 @@
     "description": "通过英语单词掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-002065",
-      "lm-q-002194",
-      "lm-q-002038"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "英语单词"
     ],
@@ -6173,11 +5145,7 @@
     "description": "通过编程入门掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-001649",
-      "lm-q-000158",
-      "lm-q-001349"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "编程入门"
     ],
@@ -6197,11 +5165,7 @@
     "description": "通过算法刷题掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-001794",
-      "lm-q-000912",
-      "lm-q-001212"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "算法刷题"
     ],
@@ -6221,11 +5185,7 @@
     "description": "通过数字逻辑掌握学习方法",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "lm-q-000825",
-      "lm-q-000607",
-      "lm-q-002432"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "数字逻辑"
     ],

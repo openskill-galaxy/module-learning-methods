@@ -1,31 +1,64 @@
 [
   {
     "id": "mod-learning-methods-exam-1",
-    "slug": "final-exam",
-    "title": "高效学习方法与知识管理 核心期末综合自测",
-    "summary": "全面检验您对 高效学习方法与知识管理 所有阶段知识体系的掌握程度。",
+    "slug": "basic-exam",
+    "title": "高效学习方法 基础入门测评",
+    "summary": "考查主动回忆、遗忘曲线、费曼学习法、错题复盘等核心概念的基础理解，适合刚完成入门课程的学习者摸底。",
     "difficulty": "easy",
     "questionIds": [
       "mod-learning-methods-q-1",
       "mod-learning-methods-q-2",
       "mod-learning-methods-q-3",
-      "mod-learning-methods-q-4",
-      "mod-learning-methods-q-5",
-      "mod-learning-methods-q-6"
+      "mod-learning-methods-q-6",
+      "mod-learning-methods-q-12",
+      "mod-learning-methods-q-13",
+      "mod-learning-methods-q-14",
+      "mod-learning-methods-q-20",
+      "mod-learning-methods-q-21"
     ],
-    "timeLimitMinutes": 60,
+    "timeLimitMinutes": 15,
     "passingScore": 60
   },
   {
     "id": "mod-learning-methods-exam-2",
-    "slug": "basic-exam",
-    "title": "高效学习方法与知识管理 基础概念快速评估",
-    "summary": "针对核心基础概念的摸底评估，题目精炼。",
-    "difficulty": "easy",
+    "slug": "advanced-exam",
+    "title": "高效学习方法 进阶强化测评",
+    "summary": "聚焦刻意练习、必要难度、认知负荷、知识卡片与个人知识库等进阶策略，检验方法论的辨析与应用能力。",
+    "difficulty": "medium",
+    "questionIds": [
+      "mod-learning-methods-q-4",
+      "mod-learning-methods-q-5",
+      "mod-learning-methods-q-7",
+      "mod-learning-methods-q-8",
+      "mod-learning-methods-q-9",
+      "mod-learning-methods-q-10",
+      "mod-learning-methods-q-11",
+      "mod-learning-methods-q-15",
+      "mod-learning-methods-q-16",
+      "mod-learning-methods-q-19"
+    ],
+    "timeLimitMinutes": 25,
+    "passingScore": 60
+  },
+  {
+    "id": "mod-learning-methods-exam-3",
+    "slug": "comprehensive-exam",
+    "title": "高效学习方法 综合模拟考试",
+    "summary": "覆盖学习科学理论、实践策略与知识管理全部主题的综合模拟卷，含多选、判断与简答题，全面检验掌握程度。",
+    "difficulty": "hard",
     "questionIds": [
       "mod-learning-methods-q-1",
-      "mod-learning-methods-q-2",
-      "mod-learning-methods-q-3"
+      "mod-learning-methods-q-5",
+      "mod-learning-methods-q-8",
+      "mod-learning-methods-q-9",
+      "mod-learning-methods-q-11",
+      "mod-learning-methods-q-15",
+      "mod-learning-methods-q-17",
+      "mod-learning-methods-q-18",
+      "mod-learning-methods-q-19",
+      "mod-learning-methods-q-22",
+      "mod-learning-methods-q-23",
+      "mod-learning-methods-q-24"
     ],
     "timeLimitMinutes": 30,
     "passingScore": 60
