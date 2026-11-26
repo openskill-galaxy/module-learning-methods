@@ -2,7 +2,7 @@
   "name": "openskill-module-learning-methods",
   "version": "1.0.0",
   "private": true,
-  "description": "OpenSkill Galaxy reusable static learning module template.",
+  "description": "面向自学和终身学习者",
   "type": "module",
   "scripts": {
     "dev": "vite",

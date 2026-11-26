@@ -1,71 +1,65 @@
 [
   {
     "id": "mod-learning-methods-c-1",
-    "title": "高效学习方法与知识管理 架构原理与初始化",
+    "title": "用主动回忆检验理解 / 依据遗忘曲线安排复习",
     "slug": "course-1",
-    "summary": "深度探索 高效学习方法与知识管理 的设计理念、运行架构以及初始化配置引导。",
+    "summary": "例题研习覆盖主动回忆、流畅性错觉、测试效应、间隔重复、遗忘曲线、复习算法。",
     "order": 1,
     "difficulty": "easy",
-    "estimatedHours": 44,
+    "estimatedHours": 0.4,
     "lessons": [
       "mod-learning-methods-l-1",
       "mod-learning-methods-l-2"
     ],
     "tags": [
-      "学习方法",
-      "知识管理",
       "主动回忆",
+      "流畅性错觉",
+      "测试效应",
       "间隔重复",
-      "费曼学习法",
-      "错题复盘",
-      "学习路线",
-      "个人知识库"
+      "遗忘曲线",
+      "复习算法"
     ]
   },
   {
     "id": "mod-learning-methods-c-2",
-    "title": "高效学习方法与知识管理 核心机制与开发实战",
+    "title": "用解释与错题复盘定位卡点 / 交错练习与认知负荷",
     "slug": "course-2",
-    "summary": "掌握 高效学习方法与知识管理 的核心组件、API 接口调用以及本地开发调试。",
+    "summary": "例题研习覆盖费曼学习法、错题复盘、必要难度、交错练习、认知负荷。",
     "order": 2,
     "difficulty": "easy",
-    "estimatedHours": 44,
+    "estimatedHours": 0.4,
     "lessons": [
       "mod-learning-methods-l-3",
       "mod-learning-methods-l-4"
     ],
     "tags": [
-      "学习方法",
-      "知识管理",
-      "主动回忆",
-      "间隔重复",
       "费曼学习法",
       "错题复盘",
-      "学习路线",
-      "个人知识库"
+      "必要难度",
+      "交错练习",
+      "认知负荷"
     ]
   },
   {
     "id": "mod-learning-methods-c-3",
-    "title": "高效学习方法与知识管理 高级优化与生产部署",
+    "title": "从知识卡片到检索笔记 / 把学习目标转成项目",
     "slug": "course-3",
-    "summary": "学习如何进行系统性能监控调优、高可用集群部署与数据存储。",
+    "summary": "例题研习覆盖知识卡片、间隔重复、知识管理、卡片盒笔记法、项目化学习、目标管理、SMART原则。",
     "order": 3,
     "difficulty": "easy",
-    "estimatedHours": 44,
+    "estimatedHours": 0.4,
     "lessons": [
       "mod-learning-methods-l-5",
       "mod-learning-methods-l-6"
     ],
     "tags": [
-      "学习方法",
-      "知识管理",
-      "主动回忆",
+      "知识卡片",
       "间隔重复",
-      "费曼学习法",
-      "错题复盘",
-      "学习路线",
-      "个人知识库"
+      "知识管理",
+      "卡片盒笔记法",
+      "项目化学习",
+      "目标管理",
+      "SMART原则"
     ]
   }
 ]

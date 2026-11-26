@@ -1,6 +1,7 @@
 {
-  "short_name": "OpenSkill Module",
-  "name": "OpenSkill Galaxy — 学习自测模块",
+  "short_name": "高效学习方法与知识管理",
+  "name": "OpenSkill Galaxy — 高效学习方法与知识管理",
+  "description": "面向大学生自学编程者和终身学习者的主动回忆间隔重复费曼学习法错题复盘知识卡片项目化学习刻意练习学习路线与知识管理训练。",
   "icons": [
     {
       "src": "favicon.svg",
@@ -8,9 +9,10 @@
       "sizes": "any"
     }
   ],
-  "start_url": ".",
-  "background_color": "#fbfbfd",
-  "theme_color": "#4f46e5",
+  "start_url": "/module-learning-methods/",
+  "scope": "/module-learning-methods/",
+  "background_color": "#f4f5fa",
+  "theme_color": "#3039c9",
   "display": "standalone",
   "orientation": "portrait"
 }

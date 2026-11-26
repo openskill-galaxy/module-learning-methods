@@ -29,13 +29,21 @@
       "Learn"
     ],
     "difficulty": "easy",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-learning-methods-q-1",
+      "mod-learning-methods-q-15",
+      "mod-learning-methods-q-17"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-03T00:00:00.000Z",
     "title": "主动回忆",
     "summary": "自测",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-learning-methods-q-1",
+      "mod-learning-methods-q-15",
+      "mod-learning-methods-q-17"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 主动回忆\n\n自测",
@@ -50,13 +58,25 @@
       "Learn"
     ],
     "difficulty": "easy",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-learning-methods-q-2",
+      "mod-learning-methods-q-4",
+      "mod-learning-methods-q-15",
+      "mod-learning-methods-q-20",
+      "mod-learning-methods-q-24"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-03T00:00:00.000Z",
     "title": "间隔重复",
     "summary": "记忆",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-learning-methods-q-2",
+      "mod-learning-methods-q-4",
+      "mod-learning-methods-q-15",
+      "mod-learning-methods-q-20",
+      "mod-learning-methods-q-24"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 间隔重复\n\n记忆",
@@ -71,13 +91,19 @@
       "Learn"
     ],
     "difficulty": "easy",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-learning-methods-q-3",
+      "mod-learning-methods-q-23"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-03T00:00:00.000Z",
     "title": "费曼学习法",
     "summary": "输出",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-learning-methods-q-3",
+      "mod-learning-methods-q-23"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 费曼学习法\n\n输出",
@@ -92,13 +118,17 @@
       "Learn"
     ],
     "difficulty": "easy",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-learning-methods-q-5"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-03T00:00:00.000Z",
     "title": "刻意练习",
     "summary": "技能提升",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-learning-methods-q-5"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 刻意练习\n\n技能提升",
@@ -134,13 +164,17 @@
       "Learn"
     ],
     "difficulty": "easy",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-learning-methods-q-4"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-03T00:00:00.000Z",
     "title": "知识卡片",
     "summary": "笔记",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-learning-methods-q-4"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 知识卡片\n\n笔记",
@@ -155,13 +189,19 @@
       "Learn"
     ],
     "difficulty": "easy",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-learning-methods-q-2",
+      "mod-learning-methods-q-24"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-03T00:00:00.000Z",
     "title": "遗忘曲线",
     "summary": "记忆规律",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-learning-methods-q-2",
+      "mod-learning-methods-q-24"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 遗忘曲线\n\n记忆规律",
@@ -197,13 +237,17 @@
       "Learn"
     ],
     "difficulty": "medium",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-learning-methods-q-11"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-03T00:00:00.000Z",
     "title": "项目化学习",
     "summary": "实践中学习",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-learning-methods-q-11"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 项目化学习\n\n实践中学习",
@@ -218,13 +262,17 @@
       "Learn"
     ],
     "difficulty": "medium",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-learning-methods-q-18"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-03T00:00:00.000Z",
     "title": "学习路线",
     "summary": "知识地图",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-learning-methods-q-18"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 学习路线\n\n知识地图",
@@ -333,7 +381,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念16\n\nLearn概念",
-    "slug": "learn概念16"
+    "slug": "learn概念16",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0017",
@@ -354,7 +403,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念17\n\nLearn概念",
-    "slug": "learn概念17"
+    "slug": "learn概念17",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0018",
@@ -375,7 +425,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念18\n\nLearn概念",
-    "slug": "learn概念18"
+    "slug": "learn概念18",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0019",
@@ -396,7 +447,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念19\n\nLearn概念",
-    "slug": "learn概念19"
+    "slug": "learn概念19",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0020",
@@ -417,7 +469,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念20\n\nLearn概念",
-    "slug": "learn概念20"
+    "slug": "learn概念20",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0021",
@@ -438,7 +491,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念21\n\nLearn概念",
-    "slug": "learn概念21"
+    "slug": "learn概念21",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0022",
@@ -459,7 +513,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念22\n\nLearn概念",
-    "slug": "learn概念22"
+    "slug": "learn概念22",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0023",
@@ -480,7 +535,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念23\n\nLearn概念",
-    "slug": "learn概念23"
+    "slug": "learn概念23",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0024",
@@ -501,7 +557,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念24\n\nLearn概念",
-    "slug": "learn概念24"
+    "slug": "learn概念24",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0025",
@@ -522,7 +579,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念25\n\nLearn概念",
-    "slug": "learn概念25"
+    "slug": "learn概念25",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0026",
@@ -543,7 +601,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念26\n\nLearn概念",
-    "slug": "learn概念26"
+    "slug": "learn概念26",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0027",
@@ -564,7 +623,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念27\n\nLearn概念",
-    "slug": "learn概念27"
+    "slug": "learn概念27",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0028",
@@ -585,7 +645,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念28\n\nLearn概念",
-    "slug": "learn概念28"
+    "slug": "learn概念28",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0029",
@@ -606,7 +667,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念29\n\nLearn概念",
-    "slug": "learn概念29"
+    "slug": "learn概念29",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0030",
@@ -627,7 +689,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念30\n\nLearn概念",
-    "slug": "learn概念30"
+    "slug": "learn概念30",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0031",
@@ -648,7 +711,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念31\n\nLearn概念",
-    "slug": "learn概念31"
+    "slug": "learn概念31",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0032",
@@ -669,7 +733,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念32\n\nLearn概念",
-    "slug": "learn概念32"
+    "slug": "learn概念32",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0033",
@@ -690,7 +755,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念33\n\nLearn概念",
-    "slug": "learn概念33"
+    "slug": "learn概念33",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0034",
@@ -711,7 +777,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念34\n\nLearn概念",
-    "slug": "learn概念34"
+    "slug": "learn概念34",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0035",
@@ -732,7 +799,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念35\n\nLearn概念",
-    "slug": "learn概念35"
+    "slug": "learn概念35",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0036",
@@ -753,7 +821,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念36\n\nLearn概念",
-    "slug": "learn概念36"
+    "slug": "learn概念36",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0037",
@@ -774,7 +843,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念37\n\nLearn概念",
-    "slug": "learn概念37"
+    "slug": "learn概念37",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0038",
@@ -795,7 +865,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念38\n\nLearn概念",
-    "slug": "learn概念38"
+    "slug": "learn概念38",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0039",
@@ -816,7 +887,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念39\n\nLearn概念",
-    "slug": "learn概念39"
+    "slug": "learn概念39",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0040",
@@ -837,7 +909,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念40\n\nLearn概念",
-    "slug": "learn概念40"
+    "slug": "learn概念40",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0041",
@@ -858,7 +931,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念41\n\nLearn概念",
-    "slug": "learn概念41"
+    "slug": "learn概念41",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0042",
@@ -879,7 +953,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念42\n\nLearn概念",
-    "slug": "learn概念42"
+    "slug": "learn概念42",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0043",
@@ -900,7 +975,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念43\n\nLearn概念",
-    "slug": "learn概念43"
+    "slug": "learn概念43",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0044",
@@ -921,7 +997,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念44\n\nLearn概念",
-    "slug": "learn概念44"
+    "slug": "learn概念44",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0045",
@@ -942,7 +1019,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念45\n\nLearn概念",
-    "slug": "learn概念45"
+    "slug": "learn概念45",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0046",
@@ -963,7 +1041,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念46\n\nLearn概念",
-    "slug": "learn概念46"
+    "slug": "learn概念46",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0047",
@@ -984,7 +1063,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念47\n\nLearn概念",
-    "slug": "learn概念47"
+    "slug": "learn概念47",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0048",
@@ -1005,7 +1085,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念48\n\nLearn概念",
-    "slug": "learn概念48"
+    "slug": "learn概念48",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0049",
@@ -1026,7 +1107,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念49\n\nLearn概念",
-    "slug": "learn概念49"
+    "slug": "learn概念49",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0050",
@@ -1047,7 +1129,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念50\n\nLearn概念",
-    "slug": "learn概念50"
+    "slug": "learn概念50",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0051",
@@ -1068,7 +1151,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念51\n\nLearn概念",
-    "slug": "learn概念51"
+    "slug": "learn概念51",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0052",
@@ -1089,7 +1173,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念52\n\nLearn概念",
-    "slug": "learn概念52"
+    "slug": "learn概念52",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0053",
@@ -1110,7 +1195,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念53\n\nLearn概念",
-    "slug": "learn概念53"
+    "slug": "learn概念53",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0054",
@@ -1131,7 +1217,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念54\n\nLearn概念",
-    "slug": "learn概念54"
+    "slug": "learn概念54",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0055",
@@ -1152,7 +1239,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念55\n\nLearn概念",
-    "slug": "learn概念55"
+    "slug": "learn概念55",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0056",
@@ -1173,7 +1261,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念56\n\nLearn概念",
-    "slug": "learn概念56"
+    "slug": "learn概念56",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0057",
@@ -1194,7 +1283,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念57\n\nLearn概念",
-    "slug": "learn概念57"
+    "slug": "learn概念57",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0058",
@@ -1215,7 +1305,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念58\n\nLearn概念",
-    "slug": "learn概念58"
+    "slug": "learn概念58",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0059",
@@ -1236,7 +1327,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念59\n\nLearn概念",
-    "slug": "learn概念59"
+    "slug": "learn概念59",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0060",
@@ -1257,7 +1349,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念60\n\nLearn概念",
-    "slug": "learn概念60"
+    "slug": "learn概念60",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0061",
@@ -1278,7 +1371,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念61\n\nLearn概念",
-    "slug": "learn概念61"
+    "slug": "learn概念61",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0062",
@@ -1299,7 +1393,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念62\n\nLearn概念",
-    "slug": "learn概念62"
+    "slug": "learn概念62",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0063",
@@ -1320,7 +1415,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念63\n\nLearn概念",
-    "slug": "learn概念63"
+    "slug": "learn概念63",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0064",
@@ -1341,7 +1437,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念64\n\nLearn概念",
-    "slug": "learn概念64"
+    "slug": "learn概念64",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0065",
@@ -1362,7 +1459,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念65\n\nLearn概念",
-    "slug": "learn概念65"
+    "slug": "learn概念65",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0066",
@@ -1383,7 +1481,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念66\n\nLearn概念",
-    "slug": "learn概念66"
+    "slug": "learn概念66",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0067",
@@ -1404,7 +1503,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念67\n\nLearn概念",
-    "slug": "learn概念67"
+    "slug": "learn概念67",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0068",
@@ -1425,7 +1525,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念68\n\nLearn概念",
-    "slug": "learn概念68"
+    "slug": "learn概念68",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0069",
@@ -1446,7 +1547,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念69\n\nLearn概念",
-    "slug": "learn概念69"
+    "slug": "learn概念69",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0070",
@@ -1467,7 +1569,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念70\n\nLearn概念",
-    "slug": "learn概念70"
+    "slug": "learn概念70",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0071",
@@ -1488,7 +1591,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念71\n\nLearn概念",
-    "slug": "learn概念71"
+    "slug": "learn概念71",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0072",
@@ -1509,7 +1613,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念72\n\nLearn概念",
-    "slug": "learn概念72"
+    "slug": "learn概念72",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0073",
@@ -1530,7 +1635,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念73\n\nLearn概念",
-    "slug": "learn概念73"
+    "slug": "learn概念73",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0074",
@@ -1551,7 +1657,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念74\n\nLearn概念",
-    "slug": "learn概念74"
+    "slug": "learn概念74",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0075",
@@ -1572,7 +1679,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念75\n\nLearn概念",
-    "slug": "learn概念75"
+    "slug": "learn概念75",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0076",
@@ -1593,7 +1701,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念76\n\nLearn概念",
-    "slug": "learn概念76"
+    "slug": "learn概念76",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0077",
@@ -1614,7 +1723,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念77\n\nLearn概念",
-    "slug": "learn概念77"
+    "slug": "learn概念77",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0078",
@@ -1635,7 +1745,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念78\n\nLearn概念",
-    "slug": "learn概念78"
+    "slug": "learn概念78",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0079",
@@ -1656,7 +1767,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念79\n\nLearn概念",
-    "slug": "learn概念79"
+    "slug": "learn概念79",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0080",
@@ -1677,7 +1789,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念80\n\nLearn概念",
-    "slug": "learn概念80"
+    "slug": "learn概念80",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0081",
@@ -1698,7 +1811,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念81\n\nLearn概念",
-    "slug": "learn概念81"
+    "slug": "learn概念81",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0082",
@@ -1719,7 +1833,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念82\n\nLearn概念",
-    "slug": "learn概念82"
+    "slug": "learn概念82",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0083",
@@ -1740,7 +1855,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念83\n\nLearn概念",
-    "slug": "learn概念83"
+    "slug": "learn概念83",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0084",
@@ -1761,7 +1877,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念84\n\nLearn概念",
-    "slug": "learn概念84"
+    "slug": "learn概念84",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0085",
@@ -1782,7 +1899,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念85\n\nLearn概念",
-    "slug": "learn概念85"
+    "slug": "learn概念85",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0086",
@@ -1803,7 +1921,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念86\n\nLearn概念",
-    "slug": "learn概念86"
+    "slug": "learn概念86",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0087",
@@ -1824,7 +1943,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念87\n\nLearn概念",
-    "slug": "learn概念87"
+    "slug": "learn概念87",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0088",
@@ -1845,7 +1965,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念88\n\nLearn概念",
-    "slug": "learn概念88"
+    "slug": "learn概念88",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0089",
@@ -1866,7 +1987,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念89\n\nLearn概念",
-    "slug": "learn概念89"
+    "slug": "learn概念89",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0090",
@@ -1887,7 +2009,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念90\n\nLearn概念",
-    "slug": "learn概念90"
+    "slug": "learn概念90",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0091",
@@ -1908,7 +2031,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念91\n\nLearn概念",
-    "slug": "learn概念91"
+    "slug": "learn概念91",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0092",
@@ -1929,7 +2053,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念92\n\nLearn概念",
-    "slug": "learn概念92"
+    "slug": "learn概念92",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0093",
@@ -1950,7 +2075,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念93\n\nLearn概念",
-    "slug": "learn概念93"
+    "slug": "learn概念93",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0094",
@@ -1971,7 +2097,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念94\n\nLearn概念",
-    "slug": "learn概念94"
+    "slug": "learn概念94",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0095",
@@ -1992,7 +2119,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念95\n\nLearn概念",
-    "slug": "learn概念95"
+    "slug": "learn概念95",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0096",
@@ -2013,7 +2141,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念96\n\nLearn概念",
-    "slug": "learn概念96"
+    "slug": "learn概念96",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0097",
@@ -2034,7 +2163,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念97\n\nLearn概念",
-    "slug": "learn概念97"
+    "slug": "learn概念97",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0098",
@@ -2055,7 +2185,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念98\n\nLearn概念",
-    "slug": "learn概念98"
+    "slug": "learn概念98",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0099",
@@ -2076,7 +2207,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念99\n\nLearn概念",
-    "slug": "learn概念99"
+    "slug": "learn概念99",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0100",
@@ -2097,7 +2229,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念100\n\nLearn概念",
-    "slug": "learn概念100"
+    "slug": "learn概念100",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0101",
@@ -2118,7 +2251,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念101\n\nLearn概念",
-    "slug": "learn概念101"
+    "slug": "learn概念101",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0102",
@@ -2139,7 +2273,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念102\n\nLearn概念",
-    "slug": "learn概念102"
+    "slug": "learn概念102",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0103",
@@ -2160,7 +2295,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念103\n\nLearn概念",
-    "slug": "learn概念103"
+    "slug": "learn概念103",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0104",
@@ -2181,7 +2317,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念104\n\nLearn概念",
-    "slug": "learn概念104"
+    "slug": "learn概念104",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0105",
@@ -2202,7 +2339,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念105\n\nLearn概念",
-    "slug": "learn概念105"
+    "slug": "learn概念105",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0106",
@@ -2223,7 +2361,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念106\n\nLearn概念",
-    "slug": "learn概念106"
+    "slug": "learn概念106",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0107",
@@ -2244,7 +2383,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念107\n\nLearn概念",
-    "slug": "learn概念107"
+    "slug": "learn概念107",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0108",
@@ -2265,7 +2405,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念108\n\nLearn概念",
-    "slug": "learn概念108"
+    "slug": "learn概念108",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0109",
@@ -2286,7 +2427,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念109\n\nLearn概念",
-    "slug": "learn概念109"
+    "slug": "learn概念109",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0110",
@@ -2307,7 +2449,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念110\n\nLearn概念",
-    "slug": "learn概念110"
+    "slug": "learn概念110",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0111",
@@ -2328,7 +2471,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念111\n\nLearn概念",
-    "slug": "learn概念111"
+    "slug": "learn概念111",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0112",
@@ -2349,7 +2493,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念112\n\nLearn概念",
-    "slug": "learn概念112"
+    "slug": "learn概念112",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0113",
@@ -2370,7 +2515,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念113\n\nLearn概念",
-    "slug": "learn概念113"
+    "slug": "learn概念113",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0114",
@@ -2391,7 +2537,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念114\n\nLearn概念",
-    "slug": "learn概念114"
+    "slug": "learn概念114",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0115",
@@ -2412,7 +2559,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念115\n\nLearn概念",
-    "slug": "learn概念115"
+    "slug": "learn概念115",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0116",
@@ -2433,7 +2581,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念116\n\nLearn概念",
-    "slug": "learn概念116"
+    "slug": "learn概念116",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0117",
@@ -2454,7 +2603,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念117\n\nLearn概念",
-    "slug": "learn概念117"
+    "slug": "learn概念117",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0118",
@@ -2475,7 +2625,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念118\n\nLearn概念",
-    "slug": "learn概念118"
+    "slug": "learn概念118",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0119",
@@ -2496,7 +2647,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念119\n\nLearn概念",
-    "slug": "learn概念119"
+    "slug": "learn概念119",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0120",
@@ -2517,7 +2669,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念120\n\nLearn概念",
-    "slug": "learn概念120"
+    "slug": "learn概念120",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0121",
@@ -2538,7 +2691,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念121\n\nLearn概念",
-    "slug": "learn概念121"
+    "slug": "learn概念121",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0122",
@@ -2559,7 +2713,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念122\n\nLearn概念",
-    "slug": "learn概念122"
+    "slug": "learn概念122",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0123",
@@ -2580,7 +2735,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念123\n\nLearn概念",
-    "slug": "learn概念123"
+    "slug": "learn概念123",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0124",
@@ -2601,7 +2757,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念124\n\nLearn概念",
-    "slug": "learn概念124"
+    "slug": "learn概念124",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0125",
@@ -2622,7 +2779,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念125\n\nLearn概念",
-    "slug": "learn概念125"
+    "slug": "learn概念125",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0126",
@@ -2643,7 +2801,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念126\n\nLearn概念",
-    "slug": "learn概念126"
+    "slug": "learn概念126",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0127",
@@ -2664,7 +2823,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念127\n\nLearn概念",
-    "slug": "learn概念127"
+    "slug": "learn概念127",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0128",
@@ -2685,7 +2845,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念128\n\nLearn概念",
-    "slug": "learn概念128"
+    "slug": "learn概念128",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0129",
@@ -2706,7 +2867,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念129\n\nLearn概念",
-    "slug": "learn概念129"
+    "slug": "learn概念129",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0130",
@@ -2727,7 +2889,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念130\n\nLearn概念",
-    "slug": "learn概念130"
+    "slug": "learn概念130",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0131",
@@ -2748,7 +2911,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念131\n\nLearn概念",
-    "slug": "learn概念131"
+    "slug": "learn概念131",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0132",
@@ -2769,7 +2933,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念132\n\nLearn概念",
-    "slug": "learn概念132"
+    "slug": "learn概念132",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0133",
@@ -2790,7 +2955,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念133\n\nLearn概念",
-    "slug": "learn概念133"
+    "slug": "learn概念133",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0134",
@@ -2811,7 +2977,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念134\n\nLearn概念",
-    "slug": "learn概念134"
+    "slug": "learn概念134",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0135",
@@ -2832,7 +2999,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念135\n\nLearn概念",
-    "slug": "learn概念135"
+    "slug": "learn概念135",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0136",
@@ -2853,7 +3021,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念136\n\nLearn概念",
-    "slug": "learn概念136"
+    "slug": "learn概念136",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0137",
@@ -2874,7 +3043,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念137\n\nLearn概念",
-    "slug": "learn概念137"
+    "slug": "learn概念137",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0138",
@@ -2895,7 +3065,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念138\n\nLearn概念",
-    "slug": "learn概念138"
+    "slug": "learn概念138",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0139",
@@ -2916,7 +3087,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念139\n\nLearn概念",
-    "slug": "learn概念139"
+    "slug": "learn概念139",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0140",
@@ -2937,7 +3109,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念140\n\nLearn概念",
-    "slug": "learn概念140"
+    "slug": "learn概念140",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0141",
@@ -2958,7 +3131,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念141\n\nLearn概念",
-    "slug": "learn概念141"
+    "slug": "learn概念141",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0142",
@@ -2979,7 +3153,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念142\n\nLearn概念",
-    "slug": "learn概念142"
+    "slug": "learn概念142",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0143",
@@ -3000,7 +3175,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念143\n\nLearn概念",
-    "slug": "learn概念143"
+    "slug": "learn概念143",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0144",
@@ -3021,7 +3197,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念144\n\nLearn概念",
-    "slug": "learn概念144"
+    "slug": "learn概念144",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0145",
@@ -3042,7 +3219,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念145\n\nLearn概念",
-    "slug": "learn概念145"
+    "slug": "learn概念145",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0146",
@@ -3063,7 +3241,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念146\n\nLearn概念",
-    "slug": "learn概念146"
+    "slug": "learn概念146",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0147",
@@ -3084,7 +3263,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念147\n\nLearn概念",
-    "slug": "learn概念147"
+    "slug": "learn概念147",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0148",
@@ -3105,7 +3285,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念148\n\nLearn概念",
-    "slug": "learn概念148"
+    "slug": "learn概念148",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0149",
@@ -3126,7 +3307,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念149\n\nLearn概念",
-    "slug": "learn概念149"
+    "slug": "learn概念149",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0150",
@@ -3147,7 +3329,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念150\n\nLearn概念",
-    "slug": "learn概念150"
+    "slug": "learn概念150",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0151",
@@ -3168,7 +3351,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念151\n\nLearn概念",
-    "slug": "learn概念151"
+    "slug": "learn概念151",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0152",
@@ -3189,7 +3373,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念152\n\nLearn概念",
-    "slug": "learn概念152"
+    "slug": "learn概念152",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0153",
@@ -3210,7 +3395,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念153\n\nLearn概念",
-    "slug": "learn概念153"
+    "slug": "learn概念153",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0154",
@@ -3231,7 +3417,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念154\n\nLearn概念",
-    "slug": "learn概念154"
+    "slug": "learn概念154",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0155",
@@ -3252,7 +3439,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念155\n\nLearn概念",
-    "slug": "learn概念155"
+    "slug": "learn概念155",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0156",
@@ -3273,7 +3461,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念156\n\nLearn概念",
-    "slug": "learn概念156"
+    "slug": "learn概念156",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0157",
@@ -3294,7 +3483,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念157\n\nLearn概念",
-    "slug": "learn概念157"
+    "slug": "learn概念157",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0158",
@@ -3315,7 +3505,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念158\n\nLearn概念",
-    "slug": "learn概念158"
+    "slug": "learn概念158",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0159",
@@ -3336,7 +3527,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念159\n\nLearn概念",
-    "slug": "learn概念159"
+    "slug": "learn概念159",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0160",
@@ -3357,7 +3549,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念160\n\nLearn概念",
-    "slug": "learn概念160"
+    "slug": "learn概念160",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0161",
@@ -3378,7 +3571,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念161\n\nLearn概念",
-    "slug": "learn概念161"
+    "slug": "learn概念161",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0162",
@@ -3399,7 +3593,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念162\n\nLearn概念",
-    "slug": "learn概念162"
+    "slug": "learn概念162",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0163",
@@ -3420,7 +3615,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念163\n\nLearn概念",
-    "slug": "learn概念163"
+    "slug": "learn概念163",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0164",
@@ -3441,7 +3637,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念164\n\nLearn概念",
-    "slug": "learn概念164"
+    "slug": "learn概念164",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0165",
@@ -3462,7 +3659,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念165\n\nLearn概念",
-    "slug": "learn概念165"
+    "slug": "learn概念165",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0166",
@@ -3483,7 +3681,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念166\n\nLearn概念",
-    "slug": "learn概念166"
+    "slug": "learn概念166",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0167",
@@ -3504,7 +3703,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念167\n\nLearn概念",
-    "slug": "learn概念167"
+    "slug": "learn概念167",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0168",
@@ -3525,7 +3725,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念168\n\nLearn概念",
-    "slug": "learn概念168"
+    "slug": "learn概念168",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0169",
@@ -3546,7 +3747,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念169\n\nLearn概念",
-    "slug": "learn概念169"
+    "slug": "learn概念169",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0170",
@@ -3567,7 +3769,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念170\n\nLearn概念",
-    "slug": "learn概念170"
+    "slug": "learn概念170",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0171",
@@ -3588,7 +3791,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念171\n\nLearn概念",
-    "slug": "learn概念171"
+    "slug": "learn概念171",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0172",
@@ -3609,7 +3813,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念172\n\nLearn概念",
-    "slug": "learn概念172"
+    "slug": "learn概念172",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0173",
@@ -3630,7 +3835,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念173\n\nLearn概念",
-    "slug": "learn概念173"
+    "slug": "learn概念173",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0174",
@@ -3651,7 +3857,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念174\n\nLearn概念",
-    "slug": "learn概念174"
+    "slug": "learn概念174",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0175",
@@ -3672,7 +3879,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念175\n\nLearn概念",
-    "slug": "learn概念175"
+    "slug": "learn概念175",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0176",
@@ -3693,7 +3901,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念176\n\nLearn概念",
-    "slug": "learn概念176"
+    "slug": "learn概念176",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0177",
@@ -3714,7 +3923,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念177\n\nLearn概念",
-    "slug": "learn概念177"
+    "slug": "learn概念177",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0178",
@@ -3735,7 +3945,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念178\n\nLearn概念",
-    "slug": "learn概念178"
+    "slug": "learn概念178",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0179",
@@ -3756,7 +3967,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念179\n\nLearn概念",
-    "slug": "learn概念179"
+    "slug": "learn概念179",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0180",
@@ -3777,7 +3989,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念180\n\nLearn概念",
-    "slug": "learn概念180"
+    "slug": "learn概念180",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0181",
@@ -3798,7 +4011,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念181\n\nLearn概念",
-    "slug": "learn概念181"
+    "slug": "learn概念181",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0182",
@@ -3819,7 +4033,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念182\n\nLearn概念",
-    "slug": "learn概念182"
+    "slug": "learn概念182",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0183",
@@ -3840,7 +4055,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念183\n\nLearn概念",
-    "slug": "learn概念183"
+    "slug": "learn概念183",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0184",
@@ -3861,7 +4077,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念184\n\nLearn概念",
-    "slug": "learn概念184"
+    "slug": "learn概念184",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0185",
@@ -3882,7 +4099,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念185\n\nLearn概念",
-    "slug": "learn概念185"
+    "slug": "learn概念185",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0186",
@@ -3903,7 +4121,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念186\n\nLearn概念",
-    "slug": "learn概念186"
+    "slug": "learn概念186",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0187",
@@ -3924,7 +4143,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念187\n\nLearn概念",
-    "slug": "learn概念187"
+    "slug": "learn概念187",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0188",
@@ -3945,7 +4165,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念188\n\nLearn概念",
-    "slug": "learn概念188"
+    "slug": "learn概念188",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0189",
@@ -3966,7 +4187,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念189\n\nLearn概念",
-    "slug": "learn概念189"
+    "slug": "learn概念189",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0190",
@@ -3987,7 +4209,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念190\n\nLearn概念",
-    "slug": "learn概念190"
+    "slug": "learn概念190",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0191",
@@ -4008,7 +4231,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念191\n\nLearn概念",
-    "slug": "learn概念191"
+    "slug": "learn概念191",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0192",
@@ -4029,7 +4253,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念192\n\nLearn概念",
-    "slug": "learn概念192"
+    "slug": "learn概念192",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0193",
@@ -4050,7 +4275,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念193\n\nLearn概念",
-    "slug": "learn概念193"
+    "slug": "learn概念193",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0194",
@@ -4071,7 +4297,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念194\n\nLearn概念",
-    "slug": "learn概念194"
+    "slug": "learn概念194",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0195",
@@ -4092,7 +4319,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念195\n\nLearn概念",
-    "slug": "learn概念195"
+    "slug": "learn概念195",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0196",
@@ -4113,7 +4341,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念196\n\nLearn概念",
-    "slug": "learn概念196"
+    "slug": "learn概念196",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0197",
@@ -4134,7 +4363,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念197\n\nLearn概念",
-    "slug": "learn概念197"
+    "slug": "learn概念197",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0198",
@@ -4155,7 +4385,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念198\n\nLearn概念",
-    "slug": "learn概念198"
+    "slug": "learn概念198",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0199",
@@ -4176,7 +4407,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念199\n\nLearn概念",
-    "slug": "learn概念199"
+    "slug": "learn概念199",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0200",
@@ -4197,7 +4429,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念200\n\nLearn概念",
-    "slug": "learn概念200"
+    "slug": "learn概念200",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0201",
@@ -4218,7 +4451,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念201\n\nLearn概念",
-    "slug": "learn概念201"
+    "slug": "learn概念201",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0202",
@@ -4239,7 +4473,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念202\n\nLearn概念",
-    "slug": "learn概念202"
+    "slug": "learn概念202",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0203",
@@ -4260,7 +4495,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念203\n\nLearn概念",
-    "slug": "learn概念203"
+    "slug": "learn概念203",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0204",
@@ -4281,7 +4517,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念204\n\nLearn概念",
-    "slug": "learn概念204"
+    "slug": "learn概念204",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0205",
@@ -4302,7 +4539,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念205\n\nLearn概念",
-    "slug": "learn概念205"
+    "slug": "learn概念205",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0206",
@@ -4323,7 +4561,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念206\n\nLearn概念",
-    "slug": "learn概念206"
+    "slug": "learn概念206",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0207",
@@ -4344,7 +4583,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念207\n\nLearn概念",
-    "slug": "learn概念207"
+    "slug": "learn概念207",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0208",
@@ -4365,7 +4605,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念208\n\nLearn概念",
-    "slug": "learn概念208"
+    "slug": "learn概念208",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0209",
@@ -4386,7 +4627,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念209\n\nLearn概念",
-    "slug": "learn概念209"
+    "slug": "learn概念209",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0210",
@@ -4407,7 +4649,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念210\n\nLearn概念",
-    "slug": "learn概念210"
+    "slug": "learn概念210",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0211",
@@ -4428,7 +4671,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念211\n\nLearn概念",
-    "slug": "learn概念211"
+    "slug": "learn概念211",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0212",
@@ -4449,7 +4693,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念212\n\nLearn概念",
-    "slug": "learn概念212"
+    "slug": "learn概念212",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0213",
@@ -4470,7 +4715,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念213\n\nLearn概念",
-    "slug": "learn概念213"
+    "slug": "learn概念213",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0214",
@@ -4491,7 +4737,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念214\n\nLearn概念",
-    "slug": "learn概念214"
+    "slug": "learn概念214",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0215",
@@ -4512,7 +4759,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念215\n\nLearn概念",
-    "slug": "learn概念215"
+    "slug": "learn概念215",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0216",
@@ -4533,7 +4781,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念216\n\nLearn概念",
-    "slug": "learn概念216"
+    "slug": "learn概念216",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0217",
@@ -4554,7 +4803,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念217\n\nLearn概念",
-    "slug": "learn概念217"
+    "slug": "learn概念217",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0218",
@@ -4575,7 +4825,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念218\n\nLearn概念",
-    "slug": "learn概念218"
+    "slug": "learn概念218",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0219",
@@ -4596,7 +4847,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念219\n\nLearn概念",
-    "slug": "learn概念219"
+    "slug": "learn概念219",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0220",
@@ -4617,7 +4869,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念220\n\nLearn概念",
-    "slug": "learn概念220"
+    "slug": "learn概念220",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0221",
@@ -4638,7 +4891,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念221\n\nLearn概念",
-    "slug": "learn概念221"
+    "slug": "learn概念221",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0222",
@@ -4659,7 +4913,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念222\n\nLearn概念",
-    "slug": "learn概念222"
+    "slug": "learn概念222",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0223",
@@ -4680,7 +4935,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念223\n\nLearn概念",
-    "slug": "learn概念223"
+    "slug": "learn概念223",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0224",
@@ -4701,7 +4957,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念224\n\nLearn概念",
-    "slug": "learn概念224"
+    "slug": "learn概念224",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0225",
@@ -4722,7 +4979,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念225\n\nLearn概念",
-    "slug": "learn概念225"
+    "slug": "learn概念225",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0226",
@@ -4743,7 +5001,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念226\n\nLearn概念",
-    "slug": "learn概念226"
+    "slug": "learn概念226",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0227",
@@ -4764,7 +5023,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念227\n\nLearn概念",
-    "slug": "learn概念227"
+    "slug": "learn概念227",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0228",
@@ -4785,7 +5045,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念228\n\nLearn概念",
-    "slug": "learn概念228"
+    "slug": "learn概念228",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0229",
@@ -4806,7 +5067,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念229\n\nLearn概念",
-    "slug": "learn概念229"
+    "slug": "learn概念229",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0230",
@@ -4827,7 +5089,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念230\n\nLearn概念",
-    "slug": "learn概念230"
+    "slug": "learn概念230",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0231",
@@ -4848,7 +5111,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念231\n\nLearn概念",
-    "slug": "learn概念231"
+    "slug": "learn概念231",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0232",
@@ -4869,7 +5133,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念232\n\nLearn概念",
-    "slug": "learn概念232"
+    "slug": "learn概念232",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0233",
@@ -4890,7 +5155,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念233\n\nLearn概念",
-    "slug": "learn概念233"
+    "slug": "learn概念233",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0234",
@@ -4911,7 +5177,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念234\n\nLearn概念",
-    "slug": "learn概念234"
+    "slug": "learn概念234",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0235",
@@ -4932,7 +5199,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念235\n\nLearn概念",
-    "slug": "learn概念235"
+    "slug": "learn概念235",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0236",
@@ -4953,7 +5221,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念236\n\nLearn概念",
-    "slug": "learn概念236"
+    "slug": "learn概念236",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0237",
@@ -4974,7 +5243,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念237\n\nLearn概念",
-    "slug": "learn概念237"
+    "slug": "learn概念237",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0238",
@@ -4995,7 +5265,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念238\n\nLearn概念",
-    "slug": "learn概念238"
+    "slug": "learn概念238",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0239",
@@ -5016,7 +5287,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念239\n\nLearn概念",
-    "slug": "learn概念239"
+    "slug": "learn概念239",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0240",
@@ -5037,7 +5309,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念240\n\nLearn概念",
-    "slug": "learn概念240"
+    "slug": "learn概念240",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0241",
@@ -5058,7 +5331,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念241\n\nLearn概念",
-    "slug": "learn概念241"
+    "slug": "learn概念241",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0242",
@@ -5079,7 +5353,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念242\n\nLearn概念",
-    "slug": "learn概念242"
+    "slug": "learn概念242",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0243",
@@ -5100,7 +5375,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念243\n\nLearn概念",
-    "slug": "learn概念243"
+    "slug": "learn概念243",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0244",
@@ -5121,7 +5397,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念244\n\nLearn概念",
-    "slug": "learn概念244"
+    "slug": "learn概念244",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0245",
@@ -5142,7 +5419,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念245\n\nLearn概念",
-    "slug": "learn概念245"
+    "slug": "learn概念245",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0246",
@@ -5163,7 +5441,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念246\n\nLearn概念",
-    "slug": "learn概念246"
+    "slug": "learn概念246",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0247",
@@ -5184,7 +5463,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念247\n\nLearn概念",
-    "slug": "learn概念247"
+    "slug": "learn概念247",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0248",
@@ -5205,7 +5485,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念248\n\nLearn概念",
-    "slug": "learn概念248"
+    "slug": "learn概念248",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0249",
@@ -5226,7 +5507,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念249\n\nLearn概念",
-    "slug": "learn概念249"
+    "slug": "learn概念249",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0250",
@@ -5247,7 +5529,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念250\n\nLearn概念",
-    "slug": "learn概念250"
+    "slug": "learn概念250",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0251",
@@ -5268,7 +5551,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念251\n\nLearn概念",
-    "slug": "learn概念251"
+    "slug": "learn概念251",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0252",
@@ -5289,7 +5573,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念252\n\nLearn概念",
-    "slug": "learn概念252"
+    "slug": "learn概念252",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0253",
@@ -5310,7 +5595,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念253\n\nLearn概念",
-    "slug": "learn概念253"
+    "slug": "learn概念253",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0254",
@@ -5331,7 +5617,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念254\n\nLearn概念",
-    "slug": "learn概念254"
+    "slug": "learn概念254",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0255",
@@ -5352,7 +5639,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念255\n\nLearn概念",
-    "slug": "learn概念255"
+    "slug": "learn概念255",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0256",
@@ -5373,7 +5661,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念256\n\nLearn概念",
-    "slug": "learn概念256"
+    "slug": "learn概念256",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0257",
@@ -5394,7 +5683,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念257\n\nLearn概念",
-    "slug": "learn概念257"
+    "slug": "learn概念257",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0258",
@@ -5415,7 +5705,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念258\n\nLearn概念",
-    "slug": "learn概念258"
+    "slug": "learn概念258",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0259",
@@ -5436,7 +5727,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念259\n\nLearn概念",
-    "slug": "learn概念259"
+    "slug": "learn概念259",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0260",
@@ -5457,7 +5749,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念260\n\nLearn概念",
-    "slug": "learn概念260"
+    "slug": "learn概念260",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0261",
@@ -5478,7 +5771,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念261\n\nLearn概念",
-    "slug": "learn概念261"
+    "slug": "learn概念261",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0262",
@@ -5499,7 +5793,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念262\n\nLearn概念",
-    "slug": "learn概念262"
+    "slug": "learn概念262",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0263",
@@ -5520,7 +5815,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念263\n\nLearn概念",
-    "slug": "learn概念263"
+    "slug": "learn概念263",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0264",
@@ -5541,7 +5837,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念264\n\nLearn概念",
-    "slug": "learn概念264"
+    "slug": "learn概念264",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0265",
@@ -5562,7 +5859,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念265\n\nLearn概念",
-    "slug": "learn概念265"
+    "slug": "learn概念265",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0266",
@@ -5583,7 +5881,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念266\n\nLearn概念",
-    "slug": "learn概念266"
+    "slug": "learn概念266",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0267",
@@ -5604,7 +5903,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念267\n\nLearn概念",
-    "slug": "learn概念267"
+    "slug": "learn概念267",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0268",
@@ -5625,7 +5925,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念268\n\nLearn概念",
-    "slug": "learn概念268"
+    "slug": "learn概念268",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0269",
@@ -5646,7 +5947,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念269\n\nLearn概念",
-    "slug": "learn概念269"
+    "slug": "learn概念269",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0270",
@@ -5667,7 +5969,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念270\n\nLearn概念",
-    "slug": "learn概念270"
+    "slug": "learn概念270",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0271",
@@ -5688,7 +5991,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念271\n\nLearn概念",
-    "slug": "learn概念271"
+    "slug": "learn概念271",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0272",
@@ -5709,7 +6013,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念272\n\nLearn概念",
-    "slug": "learn概念272"
+    "slug": "learn概念272",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0273",
@@ -5730,7 +6035,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念273\n\nLearn概念",
-    "slug": "learn概念273"
+    "slug": "learn概念273",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0274",
@@ -5751,7 +6057,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念274\n\nLearn概念",
-    "slug": "learn概念274"
+    "slug": "learn概念274",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0275",
@@ -5772,7 +6079,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念275\n\nLearn概念",
-    "slug": "learn概念275"
+    "slug": "learn概念275",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0276",
@@ -5793,7 +6101,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念276\n\nLearn概念",
-    "slug": "learn概念276"
+    "slug": "learn概念276",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0277",
@@ -5814,7 +6123,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念277\n\nLearn概念",
-    "slug": "learn概念277"
+    "slug": "learn概念277",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0278",
@@ -5835,7 +6145,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念278\n\nLearn概念",
-    "slug": "learn概念278"
+    "slug": "learn概念278",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0279",
@@ -5856,7 +6167,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念279\n\nLearn概念",
-    "slug": "learn概念279"
+    "slug": "learn概念279",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0280",
@@ -5877,7 +6189,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念280\n\nLearn概念",
-    "slug": "learn概念280"
+    "slug": "learn概念280",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0281",
@@ -5898,7 +6211,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念281\n\nLearn概念",
-    "slug": "learn概念281"
+    "slug": "learn概念281",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0282",
@@ -5919,7 +6233,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念282\n\nLearn概念",
-    "slug": "learn概念282"
+    "slug": "learn概念282",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0283",
@@ -5940,7 +6255,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念283\n\nLearn概念",
-    "slug": "learn概念283"
+    "slug": "learn概念283",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0284",
@@ -5961,7 +6277,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念284\n\nLearn概念",
-    "slug": "learn概念284"
+    "slug": "learn概念284",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0285",
@@ -5982,7 +6299,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念285\n\nLearn概念",
-    "slug": "learn概念285"
+    "slug": "learn概念285",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0286",
@@ -6003,7 +6321,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念286\n\nLearn概念",
-    "slug": "learn概念286"
+    "slug": "learn概念286",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0287",
@@ -6024,7 +6343,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念287\n\nLearn概念",
-    "slug": "learn概念287"
+    "slug": "learn概念287",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0288",
@@ -6045,7 +6365,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念288\n\nLearn概念",
-    "slug": "learn概念288"
+    "slug": "learn概念288",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0289",
@@ -6066,7 +6387,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念289\n\nLearn概念",
-    "slug": "learn概念289"
+    "slug": "learn概念289",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0290",
@@ -6087,7 +6409,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念290\n\nLearn概念",
-    "slug": "learn概念290"
+    "slug": "learn概念290",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0291",
@@ -6108,7 +6431,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念291\n\nLearn概念",
-    "slug": "learn概念291"
+    "slug": "learn概念291",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0292",
@@ -6129,7 +6453,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念292\n\nLearn概念",
-    "slug": "learn概念292"
+    "slug": "learn概念292",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0293",
@@ -6150,7 +6475,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念293\n\nLearn概念",
-    "slug": "learn概念293"
+    "slug": "learn概念293",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0294",
@@ -6171,7 +6497,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念294\n\nLearn概念",
-    "slug": "learn概念294"
+    "slug": "learn概念294",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0295",
@@ -6192,7 +6519,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念295\n\nLearn概念",
-    "slug": "learn概念295"
+    "slug": "learn概念295",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0296",
@@ -6213,7 +6541,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念296\n\nLearn概念",
-    "slug": "learn概念296"
+    "slug": "learn概念296",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0297",
@@ -6234,7 +6563,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念297\n\nLearn概念",
-    "slug": "learn概念297"
+    "slug": "learn概念297",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0298",
@@ -6255,7 +6585,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念298\n\nLearn概念",
-    "slug": "learn概念298"
+    "slug": "learn概念298",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0299",
@@ -6276,7 +6607,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念299\n\nLearn概念",
-    "slug": "learn概念299"
+    "slug": "learn概念299",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0300",
@@ -6297,7 +6629,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念300\n\nLearn概念",
-    "slug": "learn概念300"
+    "slug": "learn概念300",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0301",
@@ -6318,7 +6651,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念301\n\nLearn概念",
-    "slug": "learn概念301"
+    "slug": "learn概念301",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0302",
@@ -6339,7 +6673,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念302\n\nLearn概念",
-    "slug": "learn概念302"
+    "slug": "learn概念302",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0303",
@@ -6360,7 +6695,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念303\n\nLearn概念",
-    "slug": "learn概念303"
+    "slug": "learn概念303",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0304",
@@ -6381,7 +6717,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念304\n\nLearn概念",
-    "slug": "learn概念304"
+    "slug": "learn概念304",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0305",
@@ -6402,7 +6739,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念305\n\nLearn概念",
-    "slug": "learn概念305"
+    "slug": "learn概念305",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0306",
@@ -6423,7 +6761,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念306\n\nLearn概念",
-    "slug": "learn概念306"
+    "slug": "learn概念306",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0307",
@@ -6444,7 +6783,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念307\n\nLearn概念",
-    "slug": "learn概念307"
+    "slug": "learn概念307",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0308",
@@ -6465,7 +6805,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念308\n\nLearn概念",
-    "slug": "learn概念308"
+    "slug": "learn概念308",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0309",
@@ -6486,7 +6827,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念309\n\nLearn概念",
-    "slug": "learn概念309"
+    "slug": "learn概念309",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0310",
@@ -6507,7 +6849,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念310\n\nLearn概念",
-    "slug": "learn概念310"
+    "slug": "learn概念310",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0311",
@@ -6528,7 +6871,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念311\n\nLearn概念",
-    "slug": "learn概念311"
+    "slug": "learn概念311",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0312",
@@ -6549,7 +6893,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念312\n\nLearn概念",
-    "slug": "learn概念312"
+    "slug": "learn概念312",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0313",
@@ -6570,7 +6915,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念313\n\nLearn概念",
-    "slug": "learn概念313"
+    "slug": "learn概念313",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0314",
@@ -6591,7 +6937,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念314\n\nLearn概念",
-    "slug": "learn概念314"
+    "slug": "learn概念314",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0315",
@@ -6612,7 +6959,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念315\n\nLearn概念",
-    "slug": "learn概念315"
+    "slug": "learn概念315",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0316",
@@ -6633,7 +6981,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念316\n\nLearn概念",
-    "slug": "learn概念316"
+    "slug": "learn概念316",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0317",
@@ -6654,7 +7003,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念317\n\nLearn概念",
-    "slug": "learn概念317"
+    "slug": "learn概念317",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0318",
@@ -6675,7 +7025,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念318\n\nLearn概念",
-    "slug": "learn概念318"
+    "slug": "learn概念318",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0319",
@@ -6696,7 +7047,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念319\n\nLearn概念",
-    "slug": "learn概念319"
+    "slug": "learn概念319",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0320",
@@ -6717,7 +7069,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念320\n\nLearn概念",
-    "slug": "learn概念320"
+    "slug": "learn概念320",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0321",
@@ -6738,7 +7091,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念321\n\nLearn概念",
-    "slug": "learn概念321"
+    "slug": "learn概念321",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0322",
@@ -6759,7 +7113,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念322\n\nLearn概念",
-    "slug": "learn概念322"
+    "slug": "learn概念322",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0323",
@@ -6780,7 +7135,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念323\n\nLearn概念",
-    "slug": "learn概念323"
+    "slug": "learn概念323",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0324",
@@ -6801,7 +7157,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念324\n\nLearn概念",
-    "slug": "learn概念324"
+    "slug": "learn概念324",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0325",
@@ -6822,7 +7179,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念325\n\nLearn概念",
-    "slug": "learn概念325"
+    "slug": "learn概念325",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0326",
@@ -6843,7 +7201,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念326\n\nLearn概念",
-    "slug": "learn概念326"
+    "slug": "learn概念326",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0327",
@@ -6864,7 +7223,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念327\n\nLearn概念",
-    "slug": "learn概念327"
+    "slug": "learn概念327",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0328",
@@ -6885,7 +7245,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念328\n\nLearn概念",
-    "slug": "learn概念328"
+    "slug": "learn概念328",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0329",
@@ -6906,7 +7267,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念329\n\nLearn概念",
-    "slug": "learn概念329"
+    "slug": "learn概念329",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0330",
@@ -6927,7 +7289,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念330\n\nLearn概念",
-    "slug": "learn概念330"
+    "slug": "learn概念330",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0331",
@@ -6948,7 +7311,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念331\n\nLearn概念",
-    "slug": "learn概念331"
+    "slug": "learn概念331",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0332",
@@ -6969,7 +7333,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念332\n\nLearn概念",
-    "slug": "learn概念332"
+    "slug": "learn概念332",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0333",
@@ -6990,7 +7355,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念333\n\nLearn概念",
-    "slug": "learn概念333"
+    "slug": "learn概念333",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0334",
@@ -7011,7 +7377,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念334\n\nLearn概念",
-    "slug": "learn概念334"
+    "slug": "learn概念334",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0335",
@@ -7032,7 +7399,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念335\n\nLearn概念",
-    "slug": "learn概念335"
+    "slug": "learn概念335",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0336",
@@ -7053,7 +7421,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念336\n\nLearn概念",
-    "slug": "learn概念336"
+    "slug": "learn概念336",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0337",
@@ -7074,7 +7443,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念337\n\nLearn概念",
-    "slug": "learn概念337"
+    "slug": "learn概念337",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0338",
@@ -7095,7 +7465,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念338\n\nLearn概念",
-    "slug": "learn概念338"
+    "slug": "learn概念338",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0339",
@@ -7116,7 +7487,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念339\n\nLearn概念",
-    "slug": "learn概念339"
+    "slug": "learn概念339",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0340",
@@ -7137,7 +7509,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念340\n\nLearn概念",
-    "slug": "learn概念340"
+    "slug": "learn概念340",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0341",
@@ -7158,7 +7531,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念341\n\nLearn概念",
-    "slug": "learn概念341"
+    "slug": "learn概念341",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0342",
@@ -7179,7 +7553,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念342\n\nLearn概念",
-    "slug": "learn概念342"
+    "slug": "learn概念342",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0343",
@@ -7200,7 +7575,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念343\n\nLearn概念",
-    "slug": "learn概念343"
+    "slug": "learn概念343",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0344",
@@ -7221,7 +7597,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念344\n\nLearn概念",
-    "slug": "learn概念344"
+    "slug": "learn概念344",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0345",
@@ -7242,7 +7619,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念345\n\nLearn概念",
-    "slug": "learn概念345"
+    "slug": "learn概念345",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0346",
@@ -7263,7 +7641,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念346\n\nLearn概念",
-    "slug": "learn概念346"
+    "slug": "learn概念346",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0347",
@@ -7284,7 +7663,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念347\n\nLearn概念",
-    "slug": "learn概念347"
+    "slug": "learn概念347",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0348",
@@ -7305,7 +7685,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念348\n\nLearn概念",
-    "slug": "learn概念348"
+    "slug": "learn概念348",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0349",
@@ -7326,7 +7707,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念349\n\nLearn概念",
-    "slug": "learn概念349"
+    "slug": "learn概念349",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0350",
@@ -7347,7 +7729,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念350\n\nLearn概念",
-    "slug": "learn概念350"
+    "slug": "learn概念350",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0351",
@@ -7368,7 +7751,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念351\n\nLearn概念",
-    "slug": "learn概念351"
+    "slug": "learn概念351",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0352",
@@ -7389,7 +7773,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念352\n\nLearn概念",
-    "slug": "learn概念352"
+    "slug": "learn概念352",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0353",
@@ -7410,7 +7795,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念353\n\nLearn概念",
-    "slug": "learn概念353"
+    "slug": "learn概念353",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0354",
@@ -7431,7 +7817,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念354\n\nLearn概念",
-    "slug": "learn概念354"
+    "slug": "learn概念354",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0355",
@@ -7452,7 +7839,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念355\n\nLearn概念",
-    "slug": "learn概念355"
+    "slug": "learn概念355",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0356",
@@ -7473,7 +7861,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念356\n\nLearn概念",
-    "slug": "learn概念356"
+    "slug": "learn概念356",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0357",
@@ -7494,7 +7883,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念357\n\nLearn概念",
-    "slug": "learn概念357"
+    "slug": "learn概念357",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0358",
@@ -7515,7 +7905,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念358\n\nLearn概念",
-    "slug": "learn概念358"
+    "slug": "learn概念358",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0359",
@@ -7536,7 +7927,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念359\n\nLearn概念",
-    "slug": "learn概念359"
+    "slug": "learn概念359",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0360",
@@ -7557,7 +7949,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念360\n\nLearn概念",
-    "slug": "learn概念360"
+    "slug": "learn概念360",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0361",
@@ -7578,7 +7971,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念361\n\nLearn概念",
-    "slug": "learn概念361"
+    "slug": "learn概念361",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0362",
@@ -7599,7 +7993,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念362\n\nLearn概念",
-    "slug": "learn概念362"
+    "slug": "learn概念362",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0363",
@@ -7620,7 +8015,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念363\n\nLearn概念",
-    "slug": "learn概念363"
+    "slug": "learn概念363",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0364",
@@ -7641,7 +8037,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念364\n\nLearn概念",
-    "slug": "learn概念364"
+    "slug": "learn概念364",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0365",
@@ -7662,7 +8059,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念365\n\nLearn概念",
-    "slug": "learn概念365"
+    "slug": "learn概念365",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0366",
@@ -7683,7 +8081,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念366\n\nLearn概念",
-    "slug": "learn概念366"
+    "slug": "learn概念366",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0367",
@@ -7704,7 +8103,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念367\n\nLearn概念",
-    "slug": "learn概念367"
+    "slug": "learn概念367",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0368",
@@ -7725,7 +8125,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念368\n\nLearn概念",
-    "slug": "learn概念368"
+    "slug": "learn概念368",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0369",
@@ -7746,7 +8147,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念369\n\nLearn概念",
-    "slug": "learn概念369"
+    "slug": "learn概念369",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0370",
@@ -7767,7 +8169,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念370\n\nLearn概念",
-    "slug": "learn概念370"
+    "slug": "learn概念370",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0371",
@@ -7788,7 +8191,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念371\n\nLearn概念",
-    "slug": "learn概念371"
+    "slug": "learn概念371",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0372",
@@ -7809,7 +8213,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念372\n\nLearn概念",
-    "slug": "learn概念372"
+    "slug": "learn概念372",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0373",
@@ -7830,7 +8235,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念373\n\nLearn概念",
-    "slug": "learn概念373"
+    "slug": "learn概念373",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0374",
@@ -7851,7 +8257,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念374\n\nLearn概念",
-    "slug": "learn概念374"
+    "slug": "learn概念374",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0375",
@@ -7872,7 +8279,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念375\n\nLearn概念",
-    "slug": "learn概念375"
+    "slug": "learn概念375",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0376",
@@ -7893,7 +8301,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念376\n\nLearn概念",
-    "slug": "learn概念376"
+    "slug": "learn概念376",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0377",
@@ -7914,7 +8323,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念377\n\nLearn概念",
-    "slug": "learn概念377"
+    "slug": "learn概念377",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0378",
@@ -7935,7 +8345,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念378\n\nLearn概念",
-    "slug": "learn概念378"
+    "slug": "learn概念378",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0379",
@@ -7956,7 +8367,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念379\n\nLearn概念",
-    "slug": "learn概念379"
+    "slug": "learn概念379",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0380",
@@ -7977,7 +8389,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念380\n\nLearn概念",
-    "slug": "learn概念380"
+    "slug": "learn概念380",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0381",
@@ -7998,7 +8411,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念381\n\nLearn概念",
-    "slug": "learn概念381"
+    "slug": "learn概念381",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0382",
@@ -8019,7 +8433,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念382\n\nLearn概念",
-    "slug": "learn概念382"
+    "slug": "learn概念382",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0383",
@@ -8040,7 +8455,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念383\n\nLearn概念",
-    "slug": "learn概念383"
+    "slug": "learn概念383",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0384",
@@ -8061,7 +8477,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念384\n\nLearn概念",
-    "slug": "learn概念384"
+    "slug": "learn概念384",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0385",
@@ -8082,7 +8499,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念385\n\nLearn概念",
-    "slug": "learn概念385"
+    "slug": "learn概念385",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0386",
@@ -8103,7 +8521,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念386\n\nLearn概念",
-    "slug": "learn概念386"
+    "slug": "learn概念386",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0387",
@@ -8124,7 +8543,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念387\n\nLearn概念",
-    "slug": "learn概念387"
+    "slug": "learn概念387",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0388",
@@ -8145,7 +8565,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念388\n\nLearn概念",
-    "slug": "learn概念388"
+    "slug": "learn概念388",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0389",
@@ -8166,7 +8587,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念389\n\nLearn概念",
-    "slug": "learn概念389"
+    "slug": "learn概念389",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0390",
@@ -8187,7 +8609,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念390\n\nLearn概念",
-    "slug": "learn概念390"
+    "slug": "learn概念390",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0391",
@@ -8208,7 +8631,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念391\n\nLearn概念",
-    "slug": "learn概念391"
+    "slug": "learn概念391",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0392",
@@ -8229,7 +8653,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念392\n\nLearn概念",
-    "slug": "learn概念392"
+    "slug": "learn概念392",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0393",
@@ -8250,7 +8675,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念393\n\nLearn概念",
-    "slug": "learn概念393"
+    "slug": "learn概念393",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0394",
@@ -8271,7 +8697,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念394\n\nLearn概念",
-    "slug": "learn概念394"
+    "slug": "learn概念394",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0395",
@@ -8292,7 +8719,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念395\n\nLearn概念",
-    "slug": "learn概念395"
+    "slug": "learn概念395",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0396",
@@ -8313,7 +8741,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念396\n\nLearn概念",
-    "slug": "learn概念396"
+    "slug": "learn概念396",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0397",
@@ -8334,7 +8763,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念397\n\nLearn概念",
-    "slug": "learn概念397"
+    "slug": "learn概念397",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0398",
@@ -8355,7 +8785,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念398\n\nLearn概念",
-    "slug": "learn概念398"
+    "slug": "learn概念398",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0399",
@@ -8376,7 +8807,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念399\n\nLearn概念",
-    "slug": "learn概念399"
+    "slug": "learn概念399",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0400",
@@ -8397,7 +8829,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念400\n\nLearn概念",
-    "slug": "learn概念400"
+    "slug": "learn概念400",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0401",
@@ -8418,7 +8851,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念401\n\nLearn概念",
-    "slug": "learn概念401"
+    "slug": "learn概念401",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0402",
@@ -8439,7 +8873,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念402\n\nLearn概念",
-    "slug": "learn概念402"
+    "slug": "learn概念402",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0403",
@@ -8460,7 +8895,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念403\n\nLearn概念",
-    "slug": "learn概念403"
+    "slug": "learn概念403",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0404",
@@ -8481,7 +8917,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念404\n\nLearn概念",
-    "slug": "learn概念404"
+    "slug": "learn概念404",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0405",
@@ -8502,7 +8939,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念405\n\nLearn概念",
-    "slug": "learn概念405"
+    "slug": "learn概念405",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0406",
@@ -8523,7 +8961,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念406\n\nLearn概念",
-    "slug": "learn概念406"
+    "slug": "learn概念406",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0407",
@@ -8544,7 +8983,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念407\n\nLearn概念",
-    "slug": "learn概念407"
+    "slug": "learn概念407",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0408",
@@ -8565,7 +9005,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念408\n\nLearn概念",
-    "slug": "learn概念408"
+    "slug": "learn概念408",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0409",
@@ -8586,7 +9027,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念409\n\nLearn概念",
-    "slug": "learn概念409"
+    "slug": "learn概念409",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0410",
@@ -8607,7 +9049,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念410\n\nLearn概念",
-    "slug": "learn概念410"
+    "slug": "learn概念410",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0411",
@@ -8628,7 +9071,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念411\n\nLearn概念",
-    "slug": "learn概念411"
+    "slug": "learn概念411",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0412",
@@ -8649,7 +9093,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念412\n\nLearn概念",
-    "slug": "learn概念412"
+    "slug": "learn概念412",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0413",
@@ -8670,7 +9115,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念413\n\nLearn概念",
-    "slug": "learn概念413"
+    "slug": "learn概念413",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0414",
@@ -8691,7 +9137,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念414\n\nLearn概念",
-    "slug": "learn概念414"
+    "slug": "learn概念414",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0415",
@@ -8712,7 +9159,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念415\n\nLearn概念",
-    "slug": "learn概念415"
+    "slug": "learn概念415",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0416",
@@ -8733,7 +9181,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念416\n\nLearn概念",
-    "slug": "learn概念416"
+    "slug": "learn概念416",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0417",
@@ -8754,7 +9203,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念417\n\nLearn概念",
-    "slug": "learn概念417"
+    "slug": "learn概念417",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0418",
@@ -8775,7 +9225,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念418\n\nLearn概念",
-    "slug": "learn概念418"
+    "slug": "learn概念418",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0419",
@@ -8796,7 +9247,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念419\n\nLearn概念",
-    "slug": "learn概念419"
+    "slug": "learn概念419",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0420",
@@ -8817,7 +9269,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念420\n\nLearn概念",
-    "slug": "learn概念420"
+    "slug": "learn概念420",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0421",
@@ -8838,7 +9291,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念421\n\nLearn概念",
-    "slug": "learn概念421"
+    "slug": "learn概念421",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0422",
@@ -8859,7 +9313,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念422\n\nLearn概念",
-    "slug": "learn概念422"
+    "slug": "learn概念422",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0423",
@@ -8880,7 +9335,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念423\n\nLearn概念",
-    "slug": "learn概念423"
+    "slug": "learn概念423",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0424",
@@ -8901,7 +9357,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念424\n\nLearn概念",
-    "slug": "learn概念424"
+    "slug": "learn概念424",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0425",
@@ -8922,7 +9379,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念425\n\nLearn概念",
-    "slug": "learn概念425"
+    "slug": "learn概念425",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0426",
@@ -8943,7 +9401,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念426\n\nLearn概念",
-    "slug": "learn概念426"
+    "slug": "learn概念426",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0427",
@@ -8964,7 +9423,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念427\n\nLearn概念",
-    "slug": "learn概念427"
+    "slug": "learn概念427",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0428",
@@ -8985,7 +9445,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念428\n\nLearn概念",
-    "slug": "learn概念428"
+    "slug": "learn概念428",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0429",
@@ -9006,7 +9467,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念429\n\nLearn概念",
-    "slug": "learn概念429"
+    "slug": "learn概念429",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0430",
@@ -9027,7 +9489,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念430\n\nLearn概念",
-    "slug": "learn概念430"
+    "slug": "learn概念430",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0431",
@@ -9048,7 +9511,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念431\n\nLearn概念",
-    "slug": "learn概念431"
+    "slug": "learn概念431",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0432",
@@ -9069,7 +9533,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念432\n\nLearn概念",
-    "slug": "learn概念432"
+    "slug": "learn概念432",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0433",
@@ -9090,7 +9555,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念433\n\nLearn概念",
-    "slug": "learn概念433"
+    "slug": "learn概念433",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0434",
@@ -9111,7 +9577,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念434\n\nLearn概念",
-    "slug": "learn概念434"
+    "slug": "learn概念434",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0435",
@@ -9132,7 +9599,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念435\n\nLearn概念",
-    "slug": "learn概念435"
+    "slug": "learn概念435",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0436",
@@ -9153,7 +9621,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念436\n\nLearn概念",
-    "slug": "learn概念436"
+    "slug": "learn概念436",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0437",
@@ -9174,7 +9643,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念437\n\nLearn概念",
-    "slug": "learn概念437"
+    "slug": "learn概念437",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0438",
@@ -9195,7 +9665,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念438\n\nLearn概念",
-    "slug": "learn概念438"
+    "slug": "learn概念438",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0439",
@@ -9216,7 +9687,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念439\n\nLearn概念",
-    "slug": "learn概念439"
+    "slug": "learn概念439",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0440",
@@ -9237,7 +9709,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念440\n\nLearn概念",
-    "slug": "learn概念440"
+    "slug": "learn概念440",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0441",
@@ -9258,7 +9731,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念441\n\nLearn概念",
-    "slug": "learn概念441"
+    "slug": "learn概念441",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0442",
@@ -9279,7 +9753,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念442\n\nLearn概念",
-    "slug": "learn概念442"
+    "slug": "learn概念442",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0443",
@@ -9300,7 +9775,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念443\n\nLearn概念",
-    "slug": "learn概念443"
+    "slug": "learn概念443",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0444",
@@ -9321,7 +9797,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念444\n\nLearn概念",
-    "slug": "learn概念444"
+    "slug": "learn概念444",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0445",
@@ -9342,7 +9819,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念445\n\nLearn概念",
-    "slug": "learn概念445"
+    "slug": "learn概念445",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0446",
@@ -9363,7 +9841,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念446\n\nLearn概念",
-    "slug": "learn概念446"
+    "slug": "learn概念446",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0447",
@@ -9384,7 +9863,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念447\n\nLearn概念",
-    "slug": "learn概念447"
+    "slug": "learn概念447",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0448",
@@ -9405,7 +9885,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念448\n\nLearn概念",
-    "slug": "learn概念448"
+    "slug": "learn概念448",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0449",
@@ -9426,7 +9907,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念449\n\nLearn概念",
-    "slug": "learn概念449"
+    "slug": "learn概念449",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0450",
@@ -9447,7 +9929,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念450\n\nLearn概念",
-    "slug": "learn概念450"
+    "slug": "learn概念450",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0451",
@@ -9468,7 +9951,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念451\n\nLearn概念",
-    "slug": "learn概念451"
+    "slug": "learn概念451",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0452",
@@ -9489,7 +9973,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念452\n\nLearn概念",
-    "slug": "learn概念452"
+    "slug": "learn概念452",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0453",
@@ -9510,7 +9995,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念453\n\nLearn概念",
-    "slug": "learn概念453"
+    "slug": "learn概念453",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0454",
@@ -9531,7 +10017,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念454\n\nLearn概念",
-    "slug": "learn概念454"
+    "slug": "learn概念454",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0455",
@@ -9552,7 +10039,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念455\n\nLearn概念",
-    "slug": "learn概念455"
+    "slug": "learn概念455",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0456",
@@ -9573,7 +10061,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念456\n\nLearn概念",
-    "slug": "learn概念456"
+    "slug": "learn概念456",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0457",
@@ -9594,7 +10083,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念457\n\nLearn概念",
-    "slug": "learn概念457"
+    "slug": "learn概念457",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0458",
@@ -9615,7 +10105,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念458\n\nLearn概念",
-    "slug": "learn概念458"
+    "slug": "learn概念458",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0459",
@@ -9636,7 +10127,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念459\n\nLearn概念",
-    "slug": "learn概念459"
+    "slug": "learn概念459",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0460",
@@ -9657,7 +10149,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念460\n\nLearn概念",
-    "slug": "learn概念460"
+    "slug": "learn概念460",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0461",
@@ -9678,7 +10171,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念461\n\nLearn概念",
-    "slug": "learn概念461"
+    "slug": "learn概念461",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0462",
@@ -9699,7 +10193,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念462\n\nLearn概念",
-    "slug": "learn概念462"
+    "slug": "learn概念462",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0463",
@@ -9720,7 +10215,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念463\n\nLearn概念",
-    "slug": "learn概念463"
+    "slug": "learn概念463",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0464",
@@ -9741,7 +10237,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念464\n\nLearn概念",
-    "slug": "learn概念464"
+    "slug": "learn概念464",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0465",
@@ -9762,7 +10259,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念465\n\nLearn概念",
-    "slug": "learn概念465"
+    "slug": "learn概念465",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0466",
@@ -9783,7 +10281,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念466\n\nLearn概念",
-    "slug": "learn概念466"
+    "slug": "learn概念466",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0467",
@@ -9804,7 +10303,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念467\n\nLearn概念",
-    "slug": "learn概念467"
+    "slug": "learn概念467",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0468",
@@ -9825,7 +10325,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念468\n\nLearn概念",
-    "slug": "learn概念468"
+    "slug": "learn概念468",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0469",
@@ -9846,7 +10347,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念469\n\nLearn概念",
-    "slug": "learn概念469"
+    "slug": "learn概念469",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0470",
@@ -9867,7 +10369,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念470\n\nLearn概念",
-    "slug": "learn概念470"
+    "slug": "learn概念470",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0471",
@@ -9888,7 +10391,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念471\n\nLearn概念",
-    "slug": "learn概念471"
+    "slug": "learn概念471",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0472",
@@ -9909,7 +10413,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念472\n\nLearn概念",
-    "slug": "learn概念472"
+    "slug": "learn概念472",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0473",
@@ -9930,7 +10435,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念473\n\nLearn概念",
-    "slug": "learn概念473"
+    "slug": "learn概念473",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0474",
@@ -9951,7 +10457,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念474\n\nLearn概念",
-    "slug": "learn概念474"
+    "slug": "learn概念474",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0475",
@@ -9972,7 +10479,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念475\n\nLearn概念",
-    "slug": "learn概念475"
+    "slug": "learn概念475",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0476",
@@ -9993,7 +10501,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念476\n\nLearn概念",
-    "slug": "learn概念476"
+    "slug": "learn概念476",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0477",
@@ -10014,7 +10523,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念477\n\nLearn概念",
-    "slug": "learn概念477"
+    "slug": "learn概念477",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0478",
@@ -10035,7 +10545,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念478\n\nLearn概念",
-    "slug": "learn概念478"
+    "slug": "learn概念478",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0479",
@@ -10056,7 +10567,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念479\n\nLearn概念",
-    "slug": "learn概念479"
+    "slug": "learn概念479",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0480",
@@ -10077,7 +10589,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念480\n\nLearn概念",
-    "slug": "learn概念480"
+    "slug": "learn概念480",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0481",
@@ -10098,7 +10611,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念481\n\nLearn概念",
-    "slug": "learn概念481"
+    "slug": "learn概念481",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0482",
@@ -10119,7 +10633,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念482\n\nLearn概念",
-    "slug": "learn概念482"
+    "slug": "learn概念482",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0483",
@@ -10140,7 +10655,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念483\n\nLearn概念",
-    "slug": "learn概念483"
+    "slug": "learn概念483",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0484",
@@ -10161,7 +10677,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念484\n\nLearn概念",
-    "slug": "learn概念484"
+    "slug": "learn概念484",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0485",
@@ -10182,7 +10699,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念485\n\nLearn概念",
-    "slug": "learn概念485"
+    "slug": "learn概念485",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0486",
@@ -10203,7 +10721,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念486\n\nLearn概念",
-    "slug": "learn概念486"
+    "slug": "learn概念486",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0487",
@@ -10224,7 +10743,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念487\n\nLearn概念",
-    "slug": "learn概念487"
+    "slug": "learn概念487",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0488",
@@ -10245,7 +10765,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念488\n\nLearn概念",
-    "slug": "learn概念488"
+    "slug": "learn概念488",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0489",
@@ -10266,7 +10787,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念489\n\nLearn概念",
-    "slug": "learn概念489"
+    "slug": "learn概念489",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0490",
@@ -10287,7 +10809,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念490\n\nLearn概念",
-    "slug": "learn概念490"
+    "slug": "learn概念490",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0491",
@@ -10308,7 +10831,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念491\n\nLearn概念",
-    "slug": "learn概念491"
+    "slug": "learn概念491",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0492",
@@ -10329,7 +10853,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念492\n\nLearn概念",
-    "slug": "learn概念492"
+    "slug": "learn概念492",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0493",
@@ -10350,7 +10875,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念493\n\nLearn概念",
-    "slug": "learn概念493"
+    "slug": "learn概念493",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0494",
@@ -10371,7 +10897,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念494\n\nLearn概念",
-    "slug": "learn概念494"
+    "slug": "learn概念494",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0495",
@@ -10392,7 +10919,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念495\n\nLearn概念",
-    "slug": "learn概念495"
+    "slug": "learn概念495",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0496",
@@ -10413,7 +10941,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念496\n\nLearn概念",
-    "slug": "learn概念496"
+    "slug": "learn概念496",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0497",
@@ -10434,7 +10963,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念497\n\nLearn概念",
-    "slug": "learn概念497"
+    "slug": "learn概念497",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0498",
@@ -10455,7 +10985,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念498\n\nLearn概念",
-    "slug": "learn概念498"
+    "slug": "learn概念498",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0499",
@@ -10476,7 +11007,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念499\n\nLearn概念",
-    "slug": "learn概念499"
+    "slug": "learn概念499",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0500",
@@ -10497,7 +11029,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念500\n\nLearn概念",
-    "slug": "learn概念500"
+    "slug": "learn概念500",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0501",
@@ -10518,7 +11051,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念501\n\nLearn概念",
-    "slug": "learn概念501"
+    "slug": "learn概念501",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0502",
@@ -10539,7 +11073,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念502\n\nLearn概念",
-    "slug": "learn概念502"
+    "slug": "learn概念502",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0503",
@@ -10560,7 +11095,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念503\n\nLearn概念",
-    "slug": "learn概念503"
+    "slug": "learn概念503",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0504",
@@ -10581,7 +11117,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念504\n\nLearn概念",
-    "slug": "learn概念504"
+    "slug": "learn概念504",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0505",
@@ -10602,7 +11139,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念505\n\nLearn概念",
-    "slug": "learn概念505"
+    "slug": "learn概念505",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0506",
@@ -10623,7 +11161,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念506\n\nLearn概念",
-    "slug": "learn概念506"
+    "slug": "learn概念506",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0507",
@@ -10644,7 +11183,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念507\n\nLearn概念",
-    "slug": "learn概念507"
+    "slug": "learn概念507",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0508",
@@ -10665,7 +11205,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念508\n\nLearn概念",
-    "slug": "learn概念508"
+    "slug": "learn概念508",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0509",
@@ -10686,7 +11227,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念509\n\nLearn概念",
-    "slug": "learn概念509"
+    "slug": "learn概念509",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0510",
@@ -10707,7 +11249,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念510\n\nLearn概念",
-    "slug": "learn概念510"
+    "slug": "learn概念510",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0511",
@@ -10728,7 +11271,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念511\n\nLearn概念",
-    "slug": "learn概念511"
+    "slug": "learn概念511",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0512",
@@ -10749,7 +11293,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念512\n\nLearn概念",
-    "slug": "learn概念512"
+    "slug": "learn概念512",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0513",
@@ -10770,7 +11315,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念513\n\nLearn概念",
-    "slug": "learn概念513"
+    "slug": "learn概念513",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0514",
@@ -10791,7 +11337,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念514\n\nLearn概念",
-    "slug": "learn概念514"
+    "slug": "learn概念514",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0515",
@@ -10812,7 +11359,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念515\n\nLearn概念",
-    "slug": "learn概念515"
+    "slug": "learn概念515",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0516",
@@ -10833,7 +11381,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念516\n\nLearn概念",
-    "slug": "learn概念516"
+    "slug": "learn概念516",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0517",
@@ -10854,7 +11403,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念517\n\nLearn概念",
-    "slug": "learn概念517"
+    "slug": "learn概念517",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0518",
@@ -10875,7 +11425,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念518\n\nLearn概念",
-    "slug": "learn概念518"
+    "slug": "learn概念518",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0519",
@@ -10896,7 +11447,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念519\n\nLearn概念",
-    "slug": "learn概念519"
+    "slug": "learn概念519",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0520",
@@ -10917,7 +11469,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念520\n\nLearn概念",
-    "slug": "learn概念520"
+    "slug": "learn概念520",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0521",
@@ -10938,7 +11491,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念521\n\nLearn概念",
-    "slug": "learn概念521"
+    "slug": "learn概念521",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0522",
@@ -10959,7 +11513,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念522\n\nLearn概念",
-    "slug": "learn概念522"
+    "slug": "learn概念522",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0523",
@@ -10980,7 +11535,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念523\n\nLearn概念",
-    "slug": "learn概念523"
+    "slug": "learn概念523",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0524",
@@ -11001,7 +11557,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念524\n\nLearn概念",
-    "slug": "learn概念524"
+    "slug": "learn概念524",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0525",
@@ -11022,7 +11579,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念525\n\nLearn概念",
-    "slug": "learn概念525"
+    "slug": "learn概念525",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0526",
@@ -11043,7 +11601,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念526\n\nLearn概念",
-    "slug": "learn概念526"
+    "slug": "learn概念526",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0527",
@@ -11064,7 +11623,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念527\n\nLearn概念",
-    "slug": "learn概念527"
+    "slug": "learn概念527",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0528",
@@ -11085,7 +11645,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念528\n\nLearn概念",
-    "slug": "learn概念528"
+    "slug": "learn概念528",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0529",
@@ -11106,7 +11667,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念529\n\nLearn概念",
-    "slug": "learn概念529"
+    "slug": "learn概念529",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0530",
@@ -11127,7 +11689,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念530\n\nLearn概念",
-    "slug": "learn概念530"
+    "slug": "learn概念530",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0531",
@@ -11148,7 +11711,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念531\n\nLearn概念",
-    "slug": "learn概念531"
+    "slug": "learn概念531",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0532",
@@ -11169,7 +11733,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念532\n\nLearn概念",
-    "slug": "learn概念532"
+    "slug": "learn概念532",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0533",
@@ -11190,7 +11755,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念533\n\nLearn概念",
-    "slug": "learn概念533"
+    "slug": "learn概念533",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0534",
@@ -11211,7 +11777,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念534\n\nLearn概念",
-    "slug": "learn概念534"
+    "slug": "learn概念534",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0535",
@@ -11232,7 +11799,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念535\n\nLearn概念",
-    "slug": "learn概念535"
+    "slug": "learn概念535",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0536",
@@ -11253,7 +11821,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念536\n\nLearn概念",
-    "slug": "learn概念536"
+    "slug": "learn概念536",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0537",
@@ -11274,7 +11843,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念537\n\nLearn概念",
-    "slug": "learn概念537"
+    "slug": "learn概念537",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0538",
@@ -11295,7 +11865,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念538\n\nLearn概念",
-    "slug": "learn概念538"
+    "slug": "learn概念538",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0539",
@@ -11316,7 +11887,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念539\n\nLearn概念",
-    "slug": "learn概念539"
+    "slug": "learn概念539",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0540",
@@ -11337,7 +11909,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念540\n\nLearn概念",
-    "slug": "learn概念540"
+    "slug": "learn概念540",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0541",
@@ -11358,7 +11931,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念541\n\nLearn概念",
-    "slug": "learn概念541"
+    "slug": "learn概念541",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0542",
@@ -11379,7 +11953,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念542\n\nLearn概念",
-    "slug": "learn概念542"
+    "slug": "learn概念542",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0543",
@@ -11400,7 +11975,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念543\n\nLearn概念",
-    "slug": "learn概念543"
+    "slug": "learn概念543",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0544",
@@ -11421,7 +11997,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念544\n\nLearn概念",
-    "slug": "learn概念544"
+    "slug": "learn概念544",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0545",
@@ -11442,7 +12019,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念545\n\nLearn概念",
-    "slug": "learn概念545"
+    "slug": "learn概念545",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0546",
@@ -11463,7 +12041,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念546\n\nLearn概念",
-    "slug": "learn概念546"
+    "slug": "learn概念546",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0547",
@@ -11484,7 +12063,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念547\n\nLearn概念",
-    "slug": "learn概念547"
+    "slug": "learn概念547",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0548",
@@ -11505,7 +12085,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念548\n\nLearn概念",
-    "slug": "learn概念548"
+    "slug": "learn概念548",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0549",
@@ -11526,7 +12107,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念549\n\nLearn概念",
-    "slug": "learn概念549"
+    "slug": "learn概念549",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0550",
@@ -11547,7 +12129,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念550\n\nLearn概念",
-    "slug": "learn概念550"
+    "slug": "learn概念550",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0551",
@@ -11568,7 +12151,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念551\n\nLearn概念",
-    "slug": "learn概念551"
+    "slug": "learn概念551",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0552",
@@ -11589,7 +12173,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念552\n\nLearn概念",
-    "slug": "learn概念552"
+    "slug": "learn概念552",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0553",
@@ -11610,7 +12195,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念553\n\nLearn概念",
-    "slug": "learn概念553"
+    "slug": "learn概念553",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0554",
@@ -11631,7 +12217,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念554\n\nLearn概念",
-    "slug": "learn概念554"
+    "slug": "learn概念554",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0555",
@@ -11652,7 +12239,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念555\n\nLearn概念",
-    "slug": "learn概念555"
+    "slug": "learn概念555",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0556",
@@ -11673,7 +12261,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念556\n\nLearn概念",
-    "slug": "learn概念556"
+    "slug": "learn概念556",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0557",
@@ -11694,7 +12283,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念557\n\nLearn概念",
-    "slug": "learn概念557"
+    "slug": "learn概念557",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0558",
@@ -11715,7 +12305,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念558\n\nLearn概念",
-    "slug": "learn概念558"
+    "slug": "learn概念558",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0559",
@@ -11736,7 +12327,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念559\n\nLearn概念",
-    "slug": "learn概念559"
+    "slug": "learn概念559",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0560",
@@ -11757,7 +12349,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念560\n\nLearn概念",
-    "slug": "learn概念560"
+    "slug": "learn概念560",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0561",
@@ -11778,7 +12371,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念561\n\nLearn概念",
-    "slug": "learn概念561"
+    "slug": "learn概念561",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0562",
@@ -11799,7 +12393,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念562\n\nLearn概念",
-    "slug": "learn概念562"
+    "slug": "learn概念562",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0563",
@@ -11820,7 +12415,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念563\n\nLearn概念",
-    "slug": "learn概念563"
+    "slug": "learn概念563",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0564",
@@ -11841,7 +12437,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念564\n\nLearn概念",
-    "slug": "learn概念564"
+    "slug": "learn概念564",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0565",
@@ -11862,7 +12459,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念565\n\nLearn概念",
-    "slug": "learn概念565"
+    "slug": "learn概念565",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0566",
@@ -11883,7 +12481,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念566\n\nLearn概念",
-    "slug": "learn概念566"
+    "slug": "learn概念566",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0567",
@@ -11904,7 +12503,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念567\n\nLearn概念",
-    "slug": "learn概念567"
+    "slug": "learn概念567",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0568",
@@ -11925,7 +12525,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念568\n\nLearn概念",
-    "slug": "learn概念568"
+    "slug": "learn概念568",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0569",
@@ -11946,7 +12547,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念569\n\nLearn概念",
-    "slug": "learn概念569"
+    "slug": "learn概念569",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0570",
@@ -11967,7 +12569,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念570\n\nLearn概念",
-    "slug": "learn概念570"
+    "slug": "learn概念570",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0571",
@@ -11988,7 +12591,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念571\n\nLearn概念",
-    "slug": "learn概念571"
+    "slug": "learn概念571",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0572",
@@ -12009,7 +12613,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念572\n\nLearn概念",
-    "slug": "learn概念572"
+    "slug": "learn概念572",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0573",
@@ -12030,7 +12635,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念573\n\nLearn概念",
-    "slug": "learn概念573"
+    "slug": "learn概念573",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0574",
@@ -12051,7 +12657,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念574\n\nLearn概念",
-    "slug": "learn概念574"
+    "slug": "learn概念574",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0575",
@@ -12072,7 +12679,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念575\n\nLearn概念",
-    "slug": "learn概念575"
+    "slug": "learn概念575",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0576",
@@ -12093,7 +12701,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念576\n\nLearn概念",
-    "slug": "learn概念576"
+    "slug": "learn概念576",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0577",
@@ -12114,7 +12723,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念577\n\nLearn概念",
-    "slug": "learn概念577"
+    "slug": "learn概念577",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0578",
@@ -12135,7 +12745,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念578\n\nLearn概念",
-    "slug": "learn概念578"
+    "slug": "learn概念578",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0579",
@@ -12156,7 +12767,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念579\n\nLearn概念",
-    "slug": "learn概念579"
+    "slug": "learn概念579",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0580",
@@ -12177,7 +12789,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念580\n\nLearn概念",
-    "slug": "learn概念580"
+    "slug": "learn概念580",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0581",
@@ -12198,7 +12811,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念581\n\nLearn概念",
-    "slug": "learn概念581"
+    "slug": "learn概念581",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0582",
@@ -12219,7 +12833,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念582\n\nLearn概念",
-    "slug": "learn概念582"
+    "slug": "learn概念582",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0583",
@@ -12240,7 +12855,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念583\n\nLearn概念",
-    "slug": "learn概念583"
+    "slug": "learn概念583",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0584",
@@ -12261,7 +12877,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念584\n\nLearn概念",
-    "slug": "learn概念584"
+    "slug": "learn概念584",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0585",
@@ -12282,7 +12899,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念585\n\nLearn概念",
-    "slug": "learn概念585"
+    "slug": "learn概念585",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0586",
@@ -12303,7 +12921,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念586\n\nLearn概念",
-    "slug": "learn概念586"
+    "slug": "learn概念586",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0587",
@@ -12324,7 +12943,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念587\n\nLearn概念",
-    "slug": "learn概念587"
+    "slug": "learn概念587",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0588",
@@ -12345,7 +12965,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念588\n\nLearn概念",
-    "slug": "learn概念588"
+    "slug": "learn概念588",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0589",
@@ -12366,7 +12987,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念589\n\nLearn概念",
-    "slug": "learn概念589"
+    "slug": "learn概念589",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0590",
@@ -12387,7 +13009,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念590\n\nLearn概念",
-    "slug": "learn概念590"
+    "slug": "learn概念590",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0591",
@@ -12408,7 +13031,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念591\n\nLearn概念",
-    "slug": "learn概念591"
+    "slug": "learn概念591",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0592",
@@ -12429,7 +13053,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念592\n\nLearn概念",
-    "slug": "learn概念592"
+    "slug": "learn概念592",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0593",
@@ -12450,7 +13075,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念593\n\nLearn概念",
-    "slug": "learn概念593"
+    "slug": "learn概念593",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0594",
@@ -12471,7 +13097,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念594\n\nLearn概念",
-    "slug": "learn概念594"
+    "slug": "learn概念594",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0595",
@@ -12492,7 +13119,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念595\n\nLearn概念",
-    "slug": "learn概念595"
+    "slug": "learn概念595",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0596",
@@ -12513,7 +13141,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念596\n\nLearn概念",
-    "slug": "learn概念596"
+    "slug": "learn概念596",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0597",
@@ -12534,7 +13163,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念597\n\nLearn概念",
-    "slug": "learn概念597"
+    "slug": "learn概念597",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0598",
@@ -12555,7 +13185,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念598\n\nLearn概念",
-    "slug": "learn概念598"
+    "slug": "learn概念598",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0599",
@@ -12576,7 +13207,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念599\n\nLearn概念",
-    "slug": "learn概念599"
+    "slug": "learn概念599",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0600",
@@ -12597,7 +13229,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念600\n\nLearn概念",
-    "slug": "learn概念600"
+    "slug": "learn概念600",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0601",
@@ -12618,7 +13251,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念601\n\nLearn概念",
-    "slug": "learn概念601"
+    "slug": "learn概念601",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0602",
@@ -12639,7 +13273,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念602\n\nLearn概念",
-    "slug": "learn概念602"
+    "slug": "learn概念602",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0603",
@@ -12660,7 +13295,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念603\n\nLearn概念",
-    "slug": "learn概念603"
+    "slug": "learn概念603",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0604",
@@ -12681,7 +13317,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念604\n\nLearn概念",
-    "slug": "learn概念604"
+    "slug": "learn概念604",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0605",
@@ -12702,7 +13339,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念605\n\nLearn概念",
-    "slug": "learn概念605"
+    "slug": "learn概念605",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0606",
@@ -12723,7 +13361,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念606\n\nLearn概念",
-    "slug": "learn概念606"
+    "slug": "learn概念606",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0607",
@@ -12744,7 +13383,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念607\n\nLearn概念",
-    "slug": "learn概念607"
+    "slug": "learn概念607",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0608",
@@ -12765,7 +13405,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念608\n\nLearn概念",
-    "slug": "learn概念608"
+    "slug": "learn概念608",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0609",
@@ -12786,7 +13427,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念609\n\nLearn概念",
-    "slug": "learn概念609"
+    "slug": "learn概念609",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0610",
@@ -12807,7 +13449,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念610\n\nLearn概念",
-    "slug": "learn概念610"
+    "slug": "learn概念610",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0611",
@@ -12828,7 +13471,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念611\n\nLearn概念",
-    "slug": "learn概念611"
+    "slug": "learn概念611",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0612",
@@ -12849,7 +13493,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念612\n\nLearn概念",
-    "slug": "learn概念612"
+    "slug": "learn概念612",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0613",
@@ -12870,7 +13515,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念613\n\nLearn概念",
-    "slug": "learn概念613"
+    "slug": "learn概念613",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0614",
@@ -12891,7 +13537,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念614\n\nLearn概念",
-    "slug": "learn概念614"
+    "slug": "learn概念614",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0615",
@@ -12912,7 +13559,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念615\n\nLearn概念",
-    "slug": "learn概念615"
+    "slug": "learn概念615",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0616",
@@ -12933,7 +13581,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念616\n\nLearn概念",
-    "slug": "learn概念616"
+    "slug": "learn概念616",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0617",
@@ -12954,7 +13603,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念617\n\nLearn概念",
-    "slug": "learn概念617"
+    "slug": "learn概念617",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0618",
@@ -12975,7 +13625,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念618\n\nLearn概念",
-    "slug": "learn概念618"
+    "slug": "learn概念618",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0619",
@@ -12996,7 +13647,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念619\n\nLearn概念",
-    "slug": "learn概念619"
+    "slug": "learn概念619",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0620",
@@ -13017,7 +13669,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念620\n\nLearn概念",
-    "slug": "learn概念620"
+    "slug": "learn概念620",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0621",
@@ -13038,7 +13691,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念621\n\nLearn概念",
-    "slug": "learn概念621"
+    "slug": "learn概念621",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0622",
@@ -13059,7 +13713,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念622\n\nLearn概念",
-    "slug": "learn概念622"
+    "slug": "learn概念622",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0623",
@@ -13080,7 +13735,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念623\n\nLearn概念",
-    "slug": "learn概念623"
+    "slug": "learn概念623",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0624",
@@ -13101,7 +13757,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念624\n\nLearn概念",
-    "slug": "learn概念624"
+    "slug": "learn概念624",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0625",
@@ -13122,7 +13779,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念625\n\nLearn概念",
-    "slug": "learn概念625"
+    "slug": "learn概念625",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0626",
@@ -13143,7 +13801,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念626\n\nLearn概念",
-    "slug": "learn概念626"
+    "slug": "learn概念626",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0627",
@@ -13164,7 +13823,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念627\n\nLearn概念",
-    "slug": "learn概念627"
+    "slug": "learn概念627",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0628",
@@ -13185,7 +13845,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念628\n\nLearn概念",
-    "slug": "learn概念628"
+    "slug": "learn概念628",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0629",
@@ -13206,7 +13867,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念629\n\nLearn概念",
-    "slug": "learn概念629"
+    "slug": "learn概念629",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0630",
@@ -13227,7 +13889,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念630\n\nLearn概念",
-    "slug": "learn概念630"
+    "slug": "learn概念630",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0631",
@@ -13248,7 +13911,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念631\n\nLearn概念",
-    "slug": "learn概念631"
+    "slug": "learn概念631",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0632",
@@ -13269,7 +13933,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念632\n\nLearn概念",
-    "slug": "learn概念632"
+    "slug": "learn概念632",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0633",
@@ -13290,7 +13955,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念633\n\nLearn概念",
-    "slug": "learn概念633"
+    "slug": "learn概念633",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0634",
@@ -13311,7 +13977,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念634\n\nLearn概念",
-    "slug": "learn概念634"
+    "slug": "learn概念634",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0635",
@@ -13332,7 +13999,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念635\n\nLearn概念",
-    "slug": "learn概念635"
+    "slug": "learn概念635",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0636",
@@ -13353,7 +14021,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念636\n\nLearn概念",
-    "slug": "learn概念636"
+    "slug": "learn概念636",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0637",
@@ -13374,7 +14043,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念637\n\nLearn概念",
-    "slug": "learn概念637"
+    "slug": "learn概念637",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0638",
@@ -13395,7 +14065,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念638\n\nLearn概念",
-    "slug": "learn概念638"
+    "slug": "learn概念638",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0639",
@@ -13416,7 +14087,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念639\n\nLearn概念",
-    "slug": "learn概念639"
+    "slug": "learn概念639",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0640",
@@ -13437,7 +14109,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念640\n\nLearn概念",
-    "slug": "learn概念640"
+    "slug": "learn概念640",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0641",
@@ -13458,7 +14131,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念641\n\nLearn概念",
-    "slug": "learn概念641"
+    "slug": "learn概念641",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0642",
@@ -13479,7 +14153,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念642\n\nLearn概念",
-    "slug": "learn概念642"
+    "slug": "learn概念642",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0643",
@@ -13500,7 +14175,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念643\n\nLearn概念",
-    "slug": "learn概念643"
+    "slug": "learn概念643",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0644",
@@ -13521,7 +14197,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念644\n\nLearn概念",
-    "slug": "learn概念644"
+    "slug": "learn概念644",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0645",
@@ -13542,7 +14219,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念645\n\nLearn概念",
-    "slug": "learn概念645"
+    "slug": "learn概念645",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0646",
@@ -13563,7 +14241,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念646\n\nLearn概念",
-    "slug": "learn概念646"
+    "slug": "learn概念646",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0647",
@@ -13584,7 +14263,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念647\n\nLearn概念",
-    "slug": "learn概念647"
+    "slug": "learn概念647",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0648",
@@ -13605,7 +14285,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念648\n\nLearn概念",
-    "slug": "learn概念648"
+    "slug": "learn概念648",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0649",
@@ -13626,7 +14307,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念649\n\nLearn概念",
-    "slug": "learn概念649"
+    "slug": "learn概念649",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0650",
@@ -13647,7 +14329,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念650\n\nLearn概念",
-    "slug": "learn概念650"
+    "slug": "learn概念650",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0651",
@@ -13668,7 +14351,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念651\n\nLearn概念",
-    "slug": "learn概念651"
+    "slug": "learn概念651",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0652",
@@ -13689,7 +14373,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念652\n\nLearn概念",
-    "slug": "learn概念652"
+    "slug": "learn概念652",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0653",
@@ -13710,7 +14395,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念653\n\nLearn概念",
-    "slug": "learn概念653"
+    "slug": "learn概念653",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0654",
@@ -13731,7 +14417,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念654\n\nLearn概念",
-    "slug": "learn概念654"
+    "slug": "learn概念654",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0655",
@@ -13752,7 +14439,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念655\n\nLearn概念",
-    "slug": "learn概念655"
+    "slug": "learn概念655",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0656",
@@ -13773,7 +14461,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念656\n\nLearn概念",
-    "slug": "learn概念656"
+    "slug": "learn概念656",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0657",
@@ -13794,7 +14483,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念657\n\nLearn概念",
-    "slug": "learn概念657"
+    "slug": "learn概念657",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0658",
@@ -13815,7 +14505,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念658\n\nLearn概念",
-    "slug": "learn概念658"
+    "slug": "learn概念658",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0659",
@@ -13836,7 +14527,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念659\n\nLearn概念",
-    "slug": "learn概念659"
+    "slug": "learn概念659",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0660",
@@ -13857,7 +14549,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念660\n\nLearn概念",
-    "slug": "learn概念660"
+    "slug": "learn概念660",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0661",
@@ -13878,7 +14571,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念661\n\nLearn概念",
-    "slug": "learn概念661"
+    "slug": "learn概念661",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0662",
@@ -13899,7 +14593,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念662\n\nLearn概念",
-    "slug": "learn概念662"
+    "slug": "learn概念662",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0663",
@@ -13920,7 +14615,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念663\n\nLearn概念",
-    "slug": "learn概念663"
+    "slug": "learn概念663",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0664",
@@ -13941,7 +14637,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念664\n\nLearn概念",
-    "slug": "learn概念664"
+    "slug": "learn概念664",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0665",
@@ -13962,7 +14659,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念665\n\nLearn概念",
-    "slug": "learn概念665"
+    "slug": "learn概念665",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0666",
@@ -13983,7 +14681,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念666\n\nLearn概念",
-    "slug": "learn概念666"
+    "slug": "learn概念666",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0667",
@@ -14004,7 +14703,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念667\n\nLearn概念",
-    "slug": "learn概念667"
+    "slug": "learn概念667",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0668",
@@ -14025,7 +14725,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念668\n\nLearn概念",
-    "slug": "learn概念668"
+    "slug": "learn概念668",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0669",
@@ -14046,7 +14747,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念669\n\nLearn概念",
-    "slug": "learn概念669"
+    "slug": "learn概念669",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0670",
@@ -14067,7 +14769,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念670\n\nLearn概念",
-    "slug": "learn概念670"
+    "slug": "learn概念670",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0671",
@@ -14088,7 +14791,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念671\n\nLearn概念",
-    "slug": "learn概念671"
+    "slug": "learn概念671",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0672",
@@ -14109,7 +14813,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念672\n\nLearn概念",
-    "slug": "learn概念672"
+    "slug": "learn概念672",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0673",
@@ -14130,7 +14835,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念673\n\nLearn概念",
-    "slug": "learn概念673"
+    "slug": "learn概念673",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0674",
@@ -14151,7 +14857,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念674\n\nLearn概念",
-    "slug": "learn概念674"
+    "slug": "learn概念674",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0675",
@@ -14172,7 +14879,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念675\n\nLearn概念",
-    "slug": "learn概念675"
+    "slug": "learn概念675",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0676",
@@ -14193,7 +14901,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念676\n\nLearn概念",
-    "slug": "learn概念676"
+    "slug": "learn概念676",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0677",
@@ -14214,7 +14923,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念677\n\nLearn概念",
-    "slug": "learn概念677"
+    "slug": "learn概念677",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0678",
@@ -14235,7 +14945,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念678\n\nLearn概念",
-    "slug": "learn概念678"
+    "slug": "learn概念678",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0679",
@@ -14256,7 +14967,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念679\n\nLearn概念",
-    "slug": "learn概念679"
+    "slug": "learn概念679",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0680",
@@ -14277,7 +14989,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念680\n\nLearn概念",
-    "slug": "learn概念680"
+    "slug": "learn概念680",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0681",
@@ -14298,7 +15011,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念681\n\nLearn概念",
-    "slug": "learn概念681"
+    "slug": "learn概念681",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0682",
@@ -14319,7 +15033,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念682\n\nLearn概念",
-    "slug": "learn概念682"
+    "slug": "learn概念682",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0683",
@@ -14340,7 +15055,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念683\n\nLearn概念",
-    "slug": "learn概念683"
+    "slug": "learn概念683",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0684",
@@ -14361,7 +15077,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念684\n\nLearn概念",
-    "slug": "learn概念684"
+    "slug": "learn概念684",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0685",
@@ -14382,7 +15099,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念685\n\nLearn概念",
-    "slug": "learn概念685"
+    "slug": "learn概念685",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0686",
@@ -14403,7 +15121,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念686\n\nLearn概念",
-    "slug": "learn概念686"
+    "slug": "learn概念686",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0687",
@@ -14424,7 +15143,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念687\n\nLearn概念",
-    "slug": "learn概念687"
+    "slug": "learn概念687",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0688",
@@ -14445,7 +15165,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念688\n\nLearn概念",
-    "slug": "learn概念688"
+    "slug": "learn概念688",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0689",
@@ -14466,7 +15187,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念689\n\nLearn概念",
-    "slug": "learn概念689"
+    "slug": "learn概念689",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0690",
@@ -14487,7 +15209,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念690\n\nLearn概念",
-    "slug": "learn概念690"
+    "slug": "learn概念690",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0691",
@@ -14508,7 +15231,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念691\n\nLearn概念",
-    "slug": "learn概念691"
+    "slug": "learn概念691",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0692",
@@ -14529,7 +15253,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念692\n\nLearn概念",
-    "slug": "learn概念692"
+    "slug": "learn概念692",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0693",
@@ -14550,7 +15275,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念693\n\nLearn概念",
-    "slug": "learn概念693"
+    "slug": "learn概念693",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0694",
@@ -14571,7 +15297,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念694\n\nLearn概念",
-    "slug": "learn概念694"
+    "slug": "learn概念694",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0695",
@@ -14592,7 +15319,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念695\n\nLearn概念",
-    "slug": "learn概念695"
+    "slug": "learn概念695",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0696",
@@ -14613,7 +15341,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念696\n\nLearn概念",
-    "slug": "learn概念696"
+    "slug": "learn概念696",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0697",
@@ -14634,7 +15363,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念697\n\nLearn概念",
-    "slug": "learn概念697"
+    "slug": "learn概念697",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0698",
@@ -14655,7 +15385,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念698\n\nLearn概念",
-    "slug": "learn概念698"
+    "slug": "learn概念698",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0699",
@@ -14676,7 +15407,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念699\n\nLearn概念",
-    "slug": "learn概念699"
+    "slug": "learn概念699",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0700",
@@ -14697,7 +15429,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念700\n\nLearn概念",
-    "slug": "learn概念700"
+    "slug": "learn概念700",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0701",
@@ -14718,7 +15451,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念701\n\nLearn概念",
-    "slug": "learn概念701"
+    "slug": "learn概念701",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0702",
@@ -14739,7 +15473,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念702\n\nLearn概念",
-    "slug": "learn概念702"
+    "slug": "learn概念702",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0703",
@@ -14760,7 +15495,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念703\n\nLearn概念",
-    "slug": "learn概念703"
+    "slug": "learn概念703",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0704",
@@ -14781,7 +15517,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念704\n\nLearn概念",
-    "slug": "learn概念704"
+    "slug": "learn概念704",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0705",
@@ -14802,7 +15539,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念705\n\nLearn概念",
-    "slug": "learn概念705"
+    "slug": "learn概念705",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0706",
@@ -14823,7 +15561,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念706\n\nLearn概念",
-    "slug": "learn概念706"
+    "slug": "learn概念706",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0707",
@@ -14844,7 +15583,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念707\n\nLearn概念",
-    "slug": "learn概念707"
+    "slug": "learn概念707",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0708",
@@ -14865,7 +15605,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念708\n\nLearn概念",
-    "slug": "learn概念708"
+    "slug": "learn概念708",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0709",
@@ -14886,7 +15627,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念709\n\nLearn概念",
-    "slug": "learn概念709"
+    "slug": "learn概念709",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0710",
@@ -14907,7 +15649,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念710\n\nLearn概念",
-    "slug": "learn概念710"
+    "slug": "learn概念710",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0711",
@@ -14928,7 +15671,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念711\n\nLearn概念",
-    "slug": "learn概念711"
+    "slug": "learn概念711",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0712",
@@ -14949,7 +15693,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念712\n\nLearn概念",
-    "slug": "learn概念712"
+    "slug": "learn概念712",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0713",
@@ -14970,7 +15715,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念713\n\nLearn概念",
-    "slug": "learn概念713"
+    "slug": "learn概念713",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0714",
@@ -14991,7 +15737,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念714\n\nLearn概念",
-    "slug": "learn概念714"
+    "slug": "learn概念714",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0715",
@@ -15012,7 +15759,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念715\n\nLearn概念",
-    "slug": "learn概念715"
+    "slug": "learn概念715",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0716",
@@ -15033,7 +15781,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念716\n\nLearn概念",
-    "slug": "learn概念716"
+    "slug": "learn概念716",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0717",
@@ -15054,7 +15803,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念717\n\nLearn概念",
-    "slug": "learn概念717"
+    "slug": "learn概念717",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0718",
@@ -15075,7 +15825,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念718\n\nLearn概念",
-    "slug": "learn概念718"
+    "slug": "learn概念718",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0719",
@@ -15096,7 +15847,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念719\n\nLearn概念",
-    "slug": "learn概念719"
+    "slug": "learn概念719",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0720",
@@ -15117,7 +15869,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念720\n\nLearn概念",
-    "slug": "learn概念720"
+    "slug": "learn概念720",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0721",
@@ -15138,7 +15891,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念721\n\nLearn概念",
-    "slug": "learn概念721"
+    "slug": "learn概念721",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0722",
@@ -15159,7 +15913,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念722\n\nLearn概念",
-    "slug": "learn概念722"
+    "slug": "learn概念722",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0723",
@@ -15180,7 +15935,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念723\n\nLearn概念",
-    "slug": "learn概念723"
+    "slug": "learn概念723",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0724",
@@ -15201,7 +15957,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念724\n\nLearn概念",
-    "slug": "learn概念724"
+    "slug": "learn概念724",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0725",
@@ -15222,7 +15979,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念725\n\nLearn概念",
-    "slug": "learn概念725"
+    "slug": "learn概念725",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0726",
@@ -15243,7 +16001,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念726\n\nLearn概念",
-    "slug": "learn概念726"
+    "slug": "learn概念726",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0727",
@@ -15264,7 +16023,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念727\n\nLearn概念",
-    "slug": "learn概念727"
+    "slug": "learn概念727",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0728",
@@ -15285,7 +16045,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念728\n\nLearn概念",
-    "slug": "learn概念728"
+    "slug": "learn概念728",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0729",
@@ -15306,7 +16067,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念729\n\nLearn概念",
-    "slug": "learn概念729"
+    "slug": "learn概念729",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0730",
@@ -15327,7 +16089,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念730\n\nLearn概念",
-    "slug": "learn概念730"
+    "slug": "learn概念730",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0731",
@@ -15348,7 +16111,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念731\n\nLearn概念",
-    "slug": "learn概念731"
+    "slug": "learn概念731",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0732",
@@ -15369,7 +16133,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念732\n\nLearn概念",
-    "slug": "learn概念732"
+    "slug": "learn概念732",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0733",
@@ -15390,7 +16155,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念733\n\nLearn概念",
-    "slug": "learn概念733"
+    "slug": "learn概念733",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0734",
@@ -15411,7 +16177,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念734\n\nLearn概念",
-    "slug": "learn概念734"
+    "slug": "learn概念734",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0735",
@@ -15432,7 +16199,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn概念735\n\nLearn概念",
-    "slug": "learn概念735"
+    "slug": "learn概念735",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0736",
@@ -15453,7 +16221,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn深736\n\nLearn深入",
-    "slug": "learn深736"
+    "slug": "learn深736",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0737",
@@ -15474,7 +16243,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn深737\n\nLearn深入",
-    "slug": "learn深737"
+    "slug": "learn深737",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0738",
@@ -15495,7 +16265,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn深738\n\nLearn深入",
-    "slug": "learn深738"
+    "slug": "learn深738",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0739",
@@ -15516,7 +16287,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn深739\n\nLearn深入",
-    "slug": "learn深739"
+    "slug": "learn深739",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0740",
@@ -15537,7 +16309,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn深740\n\nLearn深入",
-    "slug": "learn深740"
+    "slug": "learn深740",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0741",
@@ -15558,7 +16331,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn深741\n\nLearn深入",
-    "slug": "learn深741"
+    "slug": "learn深741",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0742",
@@ -15579,7 +16353,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn深742\n\nLearn深入",
-    "slug": "learn深742"
+    "slug": "learn深742",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0743",
@@ -15600,7 +16375,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn深743\n\nLearn深入",
-    "slug": "learn深743"
+    "slug": "learn深743",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0744",
@@ -15621,7 +16397,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn深744\n\nLearn深入",
-    "slug": "learn深744"
+    "slug": "learn深744",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0745",
@@ -15642,7 +16419,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn深745\n\nLearn深入",
-    "slug": "learn深745"
+    "slug": "learn深745",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0746",
@@ -15663,7 +16441,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn深746\n\nLearn深入",
-    "slug": "learn深746"
+    "slug": "learn深746",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0747",
@@ -15684,7 +16463,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn深747\n\nLearn深入",
-    "slug": "learn深747"
+    "slug": "learn深747",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0748",
@@ -15705,7 +16485,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn深748\n\nLearn深入",
-    "slug": "learn深748"
+    "slug": "learn深748",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0749",
@@ -15726,7 +16507,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn深749\n\nLearn深入",
-    "slug": "learn深749"
+    "slug": "learn深749",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0750",
@@ -15747,7 +16529,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn深750\n\nLearn深入",
-    "slug": "learn深750"
+    "slug": "learn深750",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0751",
@@ -15768,7 +16551,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn深751\n\nLearn深入",
-    "slug": "learn深751"
+    "slug": "learn深751",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0752",
@@ -15789,7 +16573,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn深752\n\nLearn深入",
-    "slug": "learn深752"
+    "slug": "learn深752",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0753",
@@ -15810,7 +16595,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn深753\n\nLearn深入",
-    "slug": "learn深753"
+    "slug": "learn深753",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0754",
@@ -15831,7 +16617,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn深754\n\nLearn深入",
-    "slug": "learn深754"
+    "slug": "learn深754",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0755",
@@ -15852,7 +16639,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn深755\n\nLearn深入",
-    "slug": "learn深755"
+    "slug": "learn深755",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0756",
@@ -15873,7 +16661,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn深756\n\nLearn深入",
-    "slug": "learn深756"
+    "slug": "learn深756",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0757",
@@ -15894,7 +16683,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn深757\n\nLearn深入",
-    "slug": "learn深757"
+    "slug": "learn深757",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0758",
@@ -15915,7 +16705,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn深758\n\nLearn深入",
-    "slug": "learn深758"
+    "slug": "learn深758",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0759",
@@ -15936,7 +16727,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn深759\n\nLearn深入",
-    "slug": "learn深759"
+    "slug": "learn深759",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0760",
@@ -15957,7 +16749,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn深760\n\nLearn深入",
-    "slug": "learn深760"
+    "slug": "learn深760",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0761",
@@ -15978,7 +16771,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn深761\n\nLearn深入",
-    "slug": "learn深761"
+    "slug": "learn深761",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0762",
@@ -15999,7 +16793,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn深762\n\nLearn深入",
-    "slug": "learn深762"
+    "slug": "learn深762",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0763",
@@ -16020,7 +16815,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn深763\n\nLearn深入",
-    "slug": "learn深763"
+    "slug": "learn深763",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0764",
@@ -16041,7 +16837,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn深764\n\nLearn深入",
-    "slug": "learn深764"
+    "slug": "learn深764",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0765",
@@ -16062,7 +16859,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn深765\n\nLearn深入",
-    "slug": "learn深765"
+    "slug": "learn深765",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0766",
@@ -16083,7 +16881,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn深766\n\nLearn深入",
-    "slug": "learn深766"
+    "slug": "learn深766",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0767",
@@ -16104,7 +16903,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn深767\n\nLearn深入",
-    "slug": "learn深767"
+    "slug": "learn深767",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0768",
@@ -16125,7 +16925,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn深768\n\nLearn深入",
-    "slug": "learn深768"
+    "slug": "learn深768",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0769",
@@ -16146,7 +16947,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn深769\n\nLearn深入",
-    "slug": "learn深769"
+    "slug": "learn深769",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0770",
@@ -16167,7 +16969,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn深770\n\nLearn深入",
-    "slug": "learn深770"
+    "slug": "learn深770",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0771",
@@ -16188,7 +16991,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn深771\n\nLearn深入",
-    "slug": "learn深771"
+    "slug": "learn深771",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0772",
@@ -16209,7 +17013,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn深772\n\nLearn深入",
-    "slug": "learn深772"
+    "slug": "learn深772",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0773",
@@ -16230,7 +17035,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn深773\n\nLearn深入",
-    "slug": "learn深773"
+    "slug": "learn深773",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0774",
@@ -16251,7 +17057,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn深774\n\nLearn深入",
-    "slug": "learn深774"
+    "slug": "learn深774",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0775",
@@ -16272,7 +17079,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn深775\n\nLearn深入",
-    "slug": "learn深775"
+    "slug": "learn深775",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0776",
@@ -16293,7 +17101,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn深776\n\nLearn深入",
-    "slug": "learn深776"
+    "slug": "learn深776",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0777",
@@ -16314,7 +17123,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn深777\n\nLearn深入",
-    "slug": "learn深777"
+    "slug": "learn深777",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0778",
@@ -16335,7 +17145,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn深778\n\nLearn深入",
-    "slug": "learn深778"
+    "slug": "learn深778",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0779",
@@ -16356,7 +17167,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn深779\n\nLearn深入",
-    "slug": "learn深779"
+    "slug": "learn深779",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0780",
@@ -16377,7 +17189,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn深780\n\nLearn深入",
-    "slug": "learn深780"
+    "slug": "learn深780",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0781",
@@ -16398,7 +17211,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn深781\n\nLearn深入",
-    "slug": "learn深781"
+    "slug": "learn深781",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0782",
@@ -16419,7 +17233,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn深782\n\nLearn深入",
-    "slug": "learn深782"
+    "slug": "learn深782",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0783",
@@ -16440,7 +17255,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn深783\n\nLearn深入",
-    "slug": "learn深783"
+    "slug": "learn深783",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0784",
@@ -16461,7 +17277,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn深784\n\nLearn深入",
-    "slug": "learn深784"
+    "slug": "learn深784",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0785",
@@ -16482,7 +17299,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn深785\n\nLearn深入",
-    "slug": "learn深785"
+    "slug": "learn深785",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0786",
@@ -16503,7 +17321,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn深786\n\nLearn深入",
-    "slug": "learn深786"
+    "slug": "learn深786",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0787",
@@ -16524,7 +17343,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn深787\n\nLearn深入",
-    "slug": "learn深787"
+    "slug": "learn深787",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0788",
@@ -16545,7 +17365,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn深788\n\nLearn深入",
-    "slug": "learn深788"
+    "slug": "learn深788",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0789",
@@ -16566,7 +17387,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn深789\n\nLearn深入",
-    "slug": "learn深789"
+    "slug": "learn深789",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0790",
@@ -16587,7 +17409,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn深790\n\nLearn深入",
-    "slug": "learn深790"
+    "slug": "learn深790",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0791",
@@ -16608,7 +17431,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn深791\n\nLearn深入",
-    "slug": "learn深791"
+    "slug": "learn深791",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0792",
@@ -16629,7 +17453,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn深792\n\nLearn深入",
-    "slug": "learn深792"
+    "slug": "learn深792",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0793",
@@ -16650,7 +17475,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn深793\n\nLearn深入",
-    "slug": "learn深793"
+    "slug": "learn深793",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0794",
@@ -16671,7 +17497,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn深794\n\nLearn深入",
-    "slug": "learn深794"
+    "slug": "learn深794",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0795",
@@ -16692,7 +17519,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn深795\n\nLearn深入",
-    "slug": "learn深795"
+    "slug": "learn深795",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0796",
@@ -16713,7 +17541,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn深796\n\nLearn深入",
-    "slug": "learn深796"
+    "slug": "learn深796",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0797",
@@ -16734,7 +17563,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn深797\n\nLearn深入",
-    "slug": "learn深797"
+    "slug": "learn深797",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0798",
@@ -16755,7 +17585,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn深798\n\nLearn深入",
-    "slug": "learn深798"
+    "slug": "learn深798",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0799",
@@ -16776,7 +17607,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn深799\n\nLearn深入",
-    "slug": "learn深799"
+    "slug": "learn深799",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0800",
@@ -16797,7 +17629,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn深800\n\nLearn深入",
-    "slug": "learn深800"
+    "slug": "learn深800",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0801",
@@ -16818,7 +17651,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn深801\n\nLearn深入",
-    "slug": "learn深801"
+    "slug": "learn深801",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0802",
@@ -16839,7 +17673,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn深802\n\nLearn深入",
-    "slug": "learn深802"
+    "slug": "learn深802",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0803",
@@ -16860,7 +17695,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn深803\n\nLearn深入",
-    "slug": "learn深803"
+    "slug": "learn深803",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0804",
@@ -16881,7 +17717,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn深804\n\nLearn深入",
-    "slug": "learn深804"
+    "slug": "learn深804",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0805",
@@ -16902,7 +17739,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn深805\n\nLearn深入",
-    "slug": "learn深805"
+    "slug": "learn深805",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0806",
@@ -16923,7 +17761,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn深806\n\nLearn深入",
-    "slug": "learn深806"
+    "slug": "learn深806",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0807",
@@ -16944,7 +17783,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn深807\n\nLearn深入",
-    "slug": "learn深807"
+    "slug": "learn深807",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0808",
@@ -16965,7 +17805,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn深808\n\nLearn深入",
-    "slug": "learn深808"
+    "slug": "learn深808",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0809",
@@ -16986,7 +17827,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn深809\n\nLearn深入",
-    "slug": "learn深809"
+    "slug": "learn深809",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0810",
@@ -17007,7 +17849,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn深810\n\nLearn深入",
-    "slug": "learn深810"
+    "slug": "learn深810",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0811",
@@ -17028,7 +17871,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn深811\n\nLearn深入",
-    "slug": "learn深811"
+    "slug": "learn深811",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0812",
@@ -17049,7 +17893,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn深812\n\nLearn深入",
-    "slug": "learn深812"
+    "slug": "learn深812",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0813",
@@ -17070,7 +17915,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn深813\n\nLearn深入",
-    "slug": "learn深813"
+    "slug": "learn深813",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0814",
@@ -17091,7 +17937,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn深814\n\nLearn深入",
-    "slug": "learn深814"
+    "slug": "learn深814",
+    "editorialStatus": "draft"
   },
   {
     "id": "lm-kp-0815",
@@ -17112,6 +17959,7 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Learn深815\n\nLearn深入",
-    "slug": "learn深815"
+    "slug": "learn深815",
+    "editorialStatus": "draft"
   }
 ]
